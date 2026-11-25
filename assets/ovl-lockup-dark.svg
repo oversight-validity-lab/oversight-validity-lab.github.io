@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="1800" height="240"><rect width="900" height="120" fill="#0F1B2D"/><g transform="translate(10 10)"><ellipse cx="48" cy="49" rx="34" ry="30" fill="none" stroke="#F6F5F0" stroke-width="11"/>
+<path d="M25 74 L9 94" stroke="#F6F5F0" stroke-width="12" stroke-linecap="round"/>
+<g fill="#7FB2CC"><rect x="33" y="34" width="13" height="13" rx="3.5"/><rect x="50" y="34" width="13" height="13" rx="3.5"/><rect x="33" y="51" width="13" height="13" rx="3.5"/></g>
+<rect x="50" y="51" width="13" height="13" rx="3.5" fill="#D9541E"/>
+<path d="M102 16 L124 84 L146 16" fill="none" stroke="#F6F5F0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168 16 V84 H208" fill="none" stroke="#F6F5F0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g><text x="250" y="58" font-family="DM Sans, Inter, Arial, sans-serif" font-size="44" font-weight="700" fill="#F6F5F0" letter-spacing="-1">Oversight Validity Lab</text>
+<text x="252" y="92" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" fill="#B9C6D2" letter-spacing="4">INDEPENDENT EVIDENCE ON AI OVERSIGHT</text></svg>

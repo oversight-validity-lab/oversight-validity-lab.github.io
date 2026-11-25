@@ -3,7 +3,7 @@
 Two static pages for GitHub Pages, with no build step.
 
 - `index.html`: the home page, seven screens: hero, the problem, why it matters, what we build, the first study, proof and team, and who it's for.
-- `research.html`: method detail. Covers the first study, mitigations, the incident experiment, who changes what, the landscape, the 12-month plan and sources.
+- `research.html`: method detail. Covers the first study, mitigations, the incident experiment, who changes what, the landscape, the 18-month plan, the pivots and sources.
 - `styles.css`: all styles.
 - `main.js`: one scroll animation on the study diagram. It is skipped when the system's reduced-motion setting is on.
 
@@ -18,13 +18,7 @@ Two static pages for GitHub Pages, with no build step.
 
 ## Open items
 
-- [ ] Contact address (`mailto:TODO-contact@example.org`).
-- [ ] Logo: rebuilt from a description. Replace it with Varad's `ovl-mark.svg` files.
-- [ ] The 6 Oct incident: the deck names it "GPT-6 Astra". Add a source link, then the name.
-- [ ] The Meta incident has no linked source.
-- [ ] Source 5 links to metirai.com, not metr.org.
-- [ ] Each person to confirm their title and line. This especially applies to Cassie (employer and recusal).
-- [ ] Sampura Research: one line for the landscape table (a comment in `research.html`).
-- [ ] Research page items not yet written: the 24-month timeline (only the 12-month plan exists) and "what would make us wrong".
+- [ ] Replace `info@ovl-labs.com` once the domain and mailbox exist.
+- [ ] Add the OSF pre-registration link to the Research page when posted.
+- [ ] Swap the GPT-6 Astra source for OpenAI's own alignment-blog post if a stable URL is found.
 - [ ] Two-pager PDF link, once the PDF exists.
-- [ ] The repository is public. `noindex` keeps it out of search engines but doesn't hide it.

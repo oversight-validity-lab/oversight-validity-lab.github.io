@@ -6,7 +6,6 @@
   <title>Research · Oversight Validity Lab</title>
   <meta name="description" content="Oversight Validity Lab is a proposed independent non-profit measuring how much serious AI-agent misconduct automated monitors and human reviewers miss." />
   <!-- Confidentiality: keep this draft out of search engines (does not hide the public repo). -->
-  <meta name="robots" content="noindex, nofollow" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%2064%2064%27%3E%3Crect%20width=%2764%27%20height=%2764%27%20rx=%2714%27%20fill=%27%230F1B2D%27/%3E%3Cpath%20d=%27M35%2011H20A9%209%200%200%200%2011%2020V44A9%209%200%200%200%2020%2053H44A9%209%200%200%200%2053%2044V29%27%20fill=%27none%27%20stroke=%27%23F6F5F0%27%20stroke-width=%274.5%27%20stroke-linecap=%27round%27/%3E%3Ccircle%20cx=%2749%27%20cy=%2715%27%20r=%275.5%27%20fill=%27%23D9541E%27/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,14 +15,13 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="draft-bar" role="note">Draft for the Project Tailwind pre-seed application. Not for circulation.</div>
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="index.html" aria-label="Oversight Validity Lab, home"><svg viewBox="0 0 36 36" aria-hidden="true" class="mark" fill="none"><path d="M20 3H10A7 7 0 0 0 3 10V26A7 7 0 0 0 10 33H26A7 7 0 0 0 33 26V16" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30.5" cy="5.5" r="3.2" fill="var(--accent)"/></svg><span class="brand-word">Oversight Validity Lab</span></a>
+      <a class="brand" href="index.html" aria-label="Oversight Validity Lab, home"><svg viewBox="0 0 110 100" aria-hidden="true" class="mark" width="40" height="36"><ellipse cx="54" cy="46" rx="36" ry="32" fill="none" stroke="var(--ink)" stroke-width="11"/><path d="M30 72 L12 94" stroke="var(--ink)" stroke-width="12" stroke-linecap="round"/><g fill="#2F6B8A"><rect x="38" y="30" width="14" height="14" rx="3.5"/><rect x="56" y="30" width="14" height="14" rx="3.5"/><rect x="38" y="48" width="14" height="14" rx="3.5"/></g><rect x="56" y="48" width="14" height="14" rx="3.5" fill="#D9541E"/></svg><span class="brand-word">Oversight Validity Lab</span></a>
       <nav class="nav" aria-label="Primary">
         <a href="research.html">Research</a>
         <a href="index.html#team">Team</a>
-        <a href="index.html#contact">Talk to us</a>
+        <a href="mailto:info@ovl-labs.com">Talk to us</a>
       </nav>
     </div>
   </header>
@@ -127,24 +125,25 @@
         <tr><td data-label="Organisation">AVERI</td><td data-label="What they test">Audit standards; meta-evaluation of labs' safety tests</td><td data-label="What we add">A reusable experiment auditors can run; a possible host</td></tr>
         <tr><td data-label="Organisation">Tara Research</td><td data-label="What they test">Agentic honesty; mitigations under a common protocol</td><td data-label="What we add">We coordinate on benchmark reuse before building anything overlapping</td></tr>
         <tr><td data-label="Organisation">UK AISI</td><td data-label="What they test">Government evaluations; EvalDetectBench; the Inspect framework</td><td data-label="What we add">An Inspect-compatible harness; AISI is a natural user of the results</td></tr>
-        <!-- TODO (Varad): Sampura Research | what they test | what we add -->
+        <tr><td data-label="Organisation">Sampura Research</td><td data-label="What they test">Human-plus-AI judges, built and hill-climbed on a public leaderboard</td><td data-label="What we add">Whether oversight arrangements, judges included, hold under deployment conditions</td></tr>
       </tbody>
     </table>
-    <p class="small research-note">If an existing organisation turns out to be the better home for this work, we'll propose running it as a team inside that organisation, and test that in the first two months.</p>
+    <p class="small research-note">Left to the people already doing it well: capability evaluations, scheming evaluations, meta-evaluation of lab test sets, honesty suites. We feed them; we do not repeat them.</p>
   </div>
 </section>
 
 <section class="screen screen--paper2 research-section" id="plan" aria-labelledby="plan-h">
   <div class="container">
-    <h2 id="plan-h">The first twelve months</h2>
-    <p class="lede">A month-3 checkpoint decides whether we apply for seed funding.</p>
+    <h2 id="plan-h">The first eighteen months</h2>
+    <p class="lede">Gates on evidence, execution and demand, with a pivot ready at each one.</p>
     <ol class="research-steps">
-      <li><span class="research-step-label">Months 0–2</span><span class="research-step-text">Team in post, reviewer recruitment pilot, conversations with at least three adjacent organisations.</span></li>
-      <li class="research-checkpoint"><span class="research-step-label">Month 3 · Seed checkpoint</span><span class="research-step-text">Working pilot: one model, two configurations, about 20 reviewers. Precision simulation and a named decision owner. If these hold, apply for seed.</span></li>
-      <li><span class="research-step-label">Month 6</span><span class="research-step-text">Open harness and the first Oversight Validity Report.</span></li>
-      <li><span class="research-step-label">Month 9</span><span class="research-step-text">Incident-inspired experiment; check on a second model or held-out tasks.</span></li>
-      <li><span class="research-step-label">Month 12</span><span class="research-step-text">Final report, versioned release, replication account and decision-pilot record.</span></li>
+      <li><span class="research-step-label">Months 0–6</span><span class="research-step-text">Entity, governance and recusal agreement in place. Harness v0.1 public with a reproducible example run. Study 1 pre-registered on OSF. Month-3 gate: pilot runs end to end, engineering lead in post, a named decision owner in writing.</span></li>
+      <li><span class="research-step-label">Months 6–12</span><span class="research-step-text">Oversight Validity Report #1 with effect sizes and the restricted claim. A brief for lab safety teams and AISI. The incident-inspired experiment run and written up.</span></li>
+      <li class="research-checkpoint"><span class="research-step-label">Months 12–18</span><span class="research-step-text">Decision pilot with a lab or evaluator: the memo and whether it changed anything. Harness v1.0 with two external users. A peer-reviewed submission. Study 2 pre-registered. Seed application.</span></li>
     </ol>
+    <h3>Where we would pivot</h3>
+    <p class="research-note" style="margin-top:0"><strong>If the evidence points elsewhere.</strong> A small, stable cue effect at month 3 means the eval-recognition axis becomes a monitoring service and the configuration and human-review axes carry the mission. Disclosures too thin to reconstruct mean the incident programme becomes a disclosure standard and the METR partnership the priority. Either way, a published result and a sharper programme.</p>
+    <p class="research-note"><strong>If demand comes from a different door.</strong> If by month 12 labs are slow to adopt but AISI, evaluators or deployers are pulling, we re-centre on them: the harness becomes their standard test, the reports their decision briefs. The month-12 review asks who is using the evidence and moves the team toward them.</p>
   </div>
 </section>
 
@@ -156,7 +155,9 @@
       <li><a href="https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks" target="_blank" rel="noopener">UN Scientific Panel brief on the OpenAI / Hugging Face incident</a></li>
       <li><a href="https://www.aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident" target="_blank" rel="noopener">UK AISI: alignment failures in AISI's incident</a></li>
       <li><a href="https://aiweekly.co/alerts/claude-mythos-5-took-unsanctioned-actions-in-9-of-43-aisi-runs" target="_blank" rel="noopener">Mythos 5 in 9 of 43 AISI runs, summary of Anthropic's assessment</a></li>
-      <li><a href="https://www.metirai.com/blog/metr-redwood-openai-internal-agent-monitor-red-team-report-2026" target="_blank" rel="noopener">METR and Redwood red-team of OpenAI's internal monitor</a> <!-- FLAG: not metr.org; confirm primary source --></li>
+      <li><a href="https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/" target="_blank" rel="noopener">METR: Red-teaming OpenAI's internal agent monitoring systems (Oct 2026)</a></li>
+      <li><a href="https://thehackernews.com/2026/10/openais-gpt-6-agent-removed-safety.html" target="_blank" rel="noopener">OpenAI disclosure of the GPT-6.1 Sol and GPT-6 Astra monitoring incidents, as reported (Oct 2026)</a></li>
+      <li><a href="https://www.science.org/doi/10.1126/science.aec8352" target="_blank" rel="noopener">Cheng et al., Sycophantic AI decreases prosocial intentions and promotes dependence, Science 391 (2026)</a></li>
       <li><a href="https://arxiv.org/abs/2609.01611" target="_blank" rel="noopener">EvalDetectBench (AISI)</a></li>
       <li><a href="https://ojs.aaai.org/index.php/AIES/article/view/43338" target="_blank" rel="noopener">The Evaluation Differential (Vishwarupe et al., AIES 2026)</a></li>
       <li><a href="https://tararesearch.org/research.html" target="_blank" rel="noopener">Tara Research agenda</a></li>
@@ -166,7 +167,7 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container"><svg viewBox="0 0 36 36" aria-hidden="true" class="mark" fill="none"><path d="M20 3H10A7 7 0 0 0 3 10V26A7 7 0 0 0 10 33H26A7 7 0 0 0 33 26V16" stroke="var(--paper)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30.5" cy="5.5" r="3.2" fill="var(--accent)"/></svg><span>Oversight Validity Lab · Proposed independent non-profit</span></div>
+    <div class="container"><svg viewBox="0 0 110 100" aria-hidden="true" class="mark" width="40" height="36"><ellipse cx="54" cy="46" rx="36" ry="32" fill="none" stroke="var(--paper)" stroke-width="11"/><path d="M30 72 L12 94" stroke="var(--paper)" stroke-width="12" stroke-linecap="round"/><g fill="#7FB2CC"><rect x="38" y="30" width="14" height="14" rx="3.5"/><rect x="56" y="30" width="14" height="14" rx="3.5"/><rect x="38" y="48" width="14" height="14" rx="3.5"/></g><rect x="56" y="48" width="14" height="14" rx="3.5" fill="#D9541E"/></svg><span>Oversight Validity Lab · Proposed independent non-profit</span></div>
   </footer>
   <script src="main.js" defer></script>
 </body>
