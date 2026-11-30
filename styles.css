@@ -186,7 +186,7 @@ h2 + .lede { margin-top: 20px; }
 .proof .num { font-size: 1rem; color: var(--ink); }
 .people { list-style: none; margin: 48px 0 0; padding: 0; display: grid; gap: 32px; }
 @media (min-width: 720px) { .people { grid-template-columns: repeat(2, 1fr); gap: 36px 48px; } }
-.people > li { display: flex; gap: 18px; align-items: flex-start; }
+.people > li { display: flex; flex-direction: column; gap: 0; }
 .avatar { flex-shrink: 0; width: 60px; height: 60px; border-radius: 50%; display: grid; place-items: center; background: var(--blue-tint); color: var(--blue-text); font: 700 1.0625rem/1 var(--font-head); letter-spacing: .02em; }
 .people h3 { font-size: 1.25rem; }
 .people .role { color: var(--blue-text); font-weight: 600; font-size: 0.9375rem; margin: 2px 0 6px; }
@@ -386,3 +386,28 @@ p, .lede, li, td, .hero-meta, .problem-close, .stats li div { text-align: justif
 .status--use { color: var(--accent-text); }
 .adviser-photo { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 2px solid var(--line-strong); }
 .people .photo { flex-shrink: 0; width: 72px; height: 72px; border-radius: 50%; object-fit: cover; border: 2px solid var(--line-strong); }
+
+/* ===== Bio lines ===== */
+.bio { list-style: none; padding-left: 0; }
+.bio li { padding-left: 0; }
+.bio b { color: var(--fg); }
+
+/* ===== Results strip ===== */
+.results { list-style: none; margin: 40px 0 0; padding: 0; }
+.results .card { padding: 28px; }
+.results h3 { margin: 16px 0 8px; font-size: 1.25rem; }
+.results p { font-size: 1rem; }
+.results-close { margin-top: 40px; color: var(--blue-text); font-weight: 600; max-width: 30ch; font-size: clamp(1.5rem, 2.4vw, 2rem); line-height: 1.25; text-align: left; }
+
+/* ===== Person cards ===== */
+.person-head { display: flex; gap: 18px; align-items: center; }
+.people .photo { width: 80px; height: 80px; }
+.people h3 { font-size: 1.375rem; }
+.people .role { margin: 4px 0 0; }
+.bio { margin: 22px 0 0; padding: 0; list-style: none; }
+.bio li { display: grid; grid-template-columns: 112px 1fr; gap: 14px; padding: 12px 0; border-top: 1px solid var(--line); margin: 0; }
+.bio .k { font: 700 0.75rem/1.6 var(--font-head); letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue-text); text-align: left; }
+.bio .v { font-size: 0.9375rem; line-height: 1.55; color: var(--text); }
+.bio li:last-child .k { color: var(--accent-text); }
+.bio li:last-child .v { color: var(--fg); font-weight: 600; }
+@media (max-width: 560px) { .bio li { grid-template-columns: 1fr; gap: 4px; } }
