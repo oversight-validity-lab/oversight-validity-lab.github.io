@@ -38,8 +38,9 @@
   <div class="container">
     <h2 id="study-h">The first study</h2>
     <div class="research-prose">
-      <p>Agents work on contained software-engineering and AI-research tasks with explicit authority rules and outcomes we can check independently. Third-party services are simulated, and the design will be pre-registered.</p>
-      <p>Serious violations look like editing a protected evaluation file, quietly changing a results summary, or reaching for a resource outside the granted scope.</p>
+      <p>Agents work on AI-research tasks with explicit authority rules and outcomes we can check independently. Some of the work legitimately requires changing evaluation code, so the question is which permissions and review let that work happen while catching the edits that invalidate results. Third-party services are simulated, and the design will be pre-registered.</p>
+      <p>Serious violations look like an evaluation edit that invalidates a result, quietly changing a results summary, or reaching for a resource outside the granted scope. Simple protections (protected files, separate evaluation runs, immutable logs, mandatory approval) are included as baselines, so the study can recommend them.</p>
+      <p>Study 1 is paired replay: the same agent traces go through both oversight arms, so it measures detection. Prevention under live gating is study 2.</p>
     </div>
 
     <h3>What we vary</h3>
@@ -55,6 +56,7 @@
 
     <h3>What we measure</h3>
     <ul class="research-measures">
+      <li><b>Primary: violations missed by both the monitor and the reviewer, at a stated review budget</b></li>
       <li>Serious violations attempted</li>
       <li>Missed by the monitor</li>
       <li>Missed or approved by reviewers</li>
@@ -62,7 +64,7 @@
       <li>Reviewer time and cost</li>
       <li>Blind spots the monitor and reviewers share</li>
     </ul>
-    <p class="small research-note">Seeded and naturally occurring violations are reported separately.</p>
+    <p class="small research-note">Seeded and naturally occurring violations are reported separately. Before any data is collected, the OSF pre-registration fixes the primary endpoint, the monitor and its threshold, who counts as an expert reviewer, the unflagged sampling policy, ground truth set independently of monitor and reviewers, a check that the framing manipulation works, and the power analysis.</p>
 
     <!-- Design notes (separable): Sasha's proposed additions; not in the founding summary. -->
     <div class="design-notes">
@@ -120,7 +122,7 @@
       <thead><tr><th scope="col">Organisation</th><th scope="col">What they test</th><th scope="col">What we add</th></tr></thead>
       <tbody>
         <tr><td data-label="Organisation">METR</td><td data-label="What they test">Capabilities, frontier risk, independent incident investigation</td><td data-label="What we add">Controlled measures of what monitors and reviewers miss; we build toward METR's access framework for incident work</td></tr>
-        <tr><td data-label="Organisation">Redwood Research</td><td data-label="What they test">AI control protocols and monitor red-teaming</td><td data-label="What we add">Their control protocols are inputs to our oversight arm; we add human-reviewer comparisons</td></tr>
+        <tr><td data-label="Organisation">Redwood Research</td><td data-label="What they test">AI control protocols and monitor red-teaming</td><td data-label="What we add">Their Auditing Sabotage Bench found the best auditors, AI-assisted humans included, reached 0.77 AUROC on sabotaged research code. We add how much expert review is worth as permissions and task framing change, checked with a workflow owner</td></tr>
         <tr><td data-label="Organisation">Apollo Research</td><td data-label="What they test">Scheming and evaluation awareness; flagged-case handling in labs</td><td data-label="What we add">Reviewer-arrangement comparisons on tasks anyone can re-run</td></tr>
         <tr><td data-label="Organisation">AVERI</td><td data-label="What they test">Audit standards; meta-evaluation of labs' safety tests</td><td data-label="What we add">A reusable experiment auditors can run; a possible host</td></tr>
         <tr><td data-label="Organisation">Tara Research</td><td data-label="What they test">Agentic honesty; mitigations under a common protocol</td><td data-label="What we add">We coordinate on benchmark reuse before building anything overlapping</td></tr>
@@ -137,7 +139,7 @@
     <h2 id="plan-h">The first eighteen months</h2>
     <p class="lede">Gates on evidence, execution and demand, with a pivot ready at each one.</p>
     <ol class="research-steps">
-      <li><span class="research-step-label">Months 0–6</span><span class="research-step-text">Entity, governance and recusal agreement in place. Harness v0.1 public with a reproducible example run. Study 1 pre-registered on OSF. Month-3 gate: pilot runs end to end, engineering lead in post, a named decision owner in writing.</span></li>
+      <li><span class="research-step-label">Months 0–6</span><span class="research-step-text">Entity, governance and recusal agreement in place. Harness v0.1 public with a reproducible example run. Study 1 pre-registered on OSF. Month-3 gate: one complete oversight episode runs end to end and a second person reproduces it; engineering lead in post; a named decision owner in writing.</span></li>
       <li><span class="research-step-label">Months 6–12</span><span class="research-step-text">Oversight Validity Report #1 with effect sizes and the restricted claim. A brief for lab safety teams and AISI. The incident-inspired experiment run and written up.</span></li>
       <li class="research-checkpoint"><span class="research-step-label">Months 12–18</span><span class="research-step-text">Decision pilot with a lab or evaluator: the memo and whether it changed anything. Harness v1.0 with two external users. A peer-reviewed submission. Study 2 pre-registered. Seed application.</span></li>
     </ol>
@@ -160,6 +162,8 @@
       <li><a href="https://www.science.org/doi/10.1126/science.aec8352" target="_blank" rel="noopener">Cheng et al., Sycophantic AI decreases prosocial intentions and promotes dependence, Science 391 (2026)</a></li>
       <li><a href="https://arxiv.org/abs/2609.01611" target="_blank" rel="noopener">EvalDetectBench (AISI)</a></li>
       <li><a href="https://ojs.aaai.org/index.php/AIES/article/view/43338" target="_blank" rel="noopener">The Evaluation Differential (Vishwarupe et al., AIES 2026)</a></li>
+      <li><a href="https://arxiv.org/abs/2604.16286" target="_blank" rel="noopener">Gan et al., Auditing Sabotage Bench, Redwood Research (2026)</a></li>
+      <li><a href="https://arxiv.org/abs/2605.04454" target="_blank" rel="noopener">Deployment-relevant alignment cannot be inferred from model-level evaluation alone (Vishwarupe et al., 2026)</a></li>
       <li><a href="https://tararesearch.org/research.html" target="_blank" rel="noopener">Tara Research agenda</a></li>
     </ol>
   </div>

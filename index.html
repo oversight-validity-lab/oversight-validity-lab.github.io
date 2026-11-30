@@ -33,7 +33,7 @@
           <p class="eyebrow">Proposed independent non-profit</p>
           <h1>How often does oversight miss AI misconduct?</h1>
           <!-- deck uses: "Does your oversight actually catch it?" -->
-          <p class="lede hero-sub">Labs publish how much agent activity their monitors see. We measure what the monitors and their human reviewers miss.</p>
+          <p class="lede hero-sub">Labs publish how much agent activity their monitors see. We measure what the monitors and their human reviewers miss, starting with AI agents doing AI research.</p>
           <div class="btn-row">
             <a class="btn btn--primary" href="#study">See the first study</a>
             <a class="btn btn--ghost" href="#contact">Talk to us</a>
@@ -102,7 +102,7 @@
         <ul class="products">
           <li><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" class="icon" fill="none" stroke="var(--blue)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="26" height="22" rx="3"/><path d="M3 11h26"/><path d="M9 16l4 3-4 3"/><path d="M16 22h6"/></svg><h3>Open harness</h3><p>An Inspect-compatible harness, so any lab or auditor can re-run our experiments.</p></li>
           <li><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" class="icon" fill="none" stroke="var(--blue)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h11l6 6v18a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" transform="translate(0 0)"/><path d="M19 3v6h6"/><path d="M10 14h8M10 18h5"/><path d="M15 24l3 3 6-7"/></svg><h3>Oversight Validity Reports</h3><p>Findings written as narrow claims a lab could truthfully put in a system card, each ending in a one-page decision table: the setting, the evidence, the default we recommend and its cost.</p></li>
-          <li><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" class="icon" fill="none" stroke="var(--blue)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12"/><path d="M21 11l-3 7-7 3 3-7z"/><circle cx="16" cy="16" r=".5"/></svg><h3>Decision pilot</h3><p>We work with an evaluator or deployer to set a real permission or review policy from the results.</p></li>
+          <li><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" class="icon" fill="none" stroke="var(--blue)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12"/><path d="M21 11l-3 7-7 3 3-7z"/><circle cx="16" cy="16" r=".5"/></svg><h3>Decision pilot</h3><p>We work with the owner of a real research workflow to set its permission and review policy from the results. First question: when research needs evaluation code changed, which permissions and review catch the edits that invalidate results?</p></li>
         </ul>
       </div>
     </section>
@@ -111,7 +111,7 @@
     <section class="screen screen--paper2" id="study">
       <div class="container">
         <h2>Monitor alone vs monitor plus expert review</h2>
-        <p class="lede">Agents do contained coding and research tasks with clear rules. We vary three things and measure what gets missed, what gets wrongly blocked and what review costs.</p>
+        <p class="lede">Agents do AI research tasks where some edits to evaluation code are legitimate. We vary three things. The headline number is what gets past both the monitor and the reviewer at a stated review budget; we also measure what gets wrongly blocked and what review costs.</p>
         <figure class="pipeline pipeline--measured">
 <svg class="fig-desktop pipeline-svg" viewBox="0 56 960 414" width="960" height="414" role="img" aria-labelledby="pl-title-sd pl-desc-sd" xmlns="http://www.w3.org/2000/svg">
 <title id="pl-title-sd">First study: three contrasts on the oversight pipeline</title>
@@ -143,15 +143,16 @@
     <!-- 6 · Proof and team -->
     <section class="screen" id="team">
       <div class="container">
-        <h2>Our track record</h2>
-        <p class="proof"><span class="num">NeurIPS 2026</span><span aria-hidden="true">·</span><span class="num">AIES 2026 ×2</span><span aria-hidden="true">·</span><span class="num">Built at UK AISI</span></p>
+        <h2>The team</h2>
+        <p class="proof"><span>Partners:</span><b style="color:var(--ink)">Open Data Institute</b><span aria-hidden="true">·</span><b style="color:var(--ink)">Oxford Institute for Ethics in AI</b><span aria-hidden="true">·</span><b style="color:var(--ink)">SPAR</b></p>
         <ul class="people">
-          <li><span class="avatar" aria-hidden="true">VV</span><div><h3>Varad Vishwarupe</h3><p class="role">Chief Executive Officer</p><p>Oxford DPhil, Ethics in AI scholar. Pivotal fellow at UK AISI. NeurIPS and AIES 2026 first author. DeepMind, Amazon, Microsoft.</p></div></li>
-          <li><span class="avatar" aria-hidden="true">SM</span><div><h3>Sasha Mitts</h3><p class="role">Head of Research</p><p>Evaluation researcher, Meta FAIR 2021 to 2025: human evaluation for SAM 2 and CausalVQA, the AILuminate safety benchmark with MLCommons.</p></div></li>
-          <li><span class="avatar" aria-hidden="true">CL</span><div><h3>Cassie Lu</h3><p class="role">Head of Agent Systems</p><p>Software engineer, Google DeepMind London: builds and evaluates Gemini Deep Research. Recused from any work involving Google models.</p></div></li>
-          <li><span class="avatar" aria-hidden="true">IM</span><div><h3>Ishan Maheshwari</h3><p class="role">Head of Engineering</p><p>Built safe-evaluation experimentation infrastructure at Meta; led six engineers shipping agentic workflows with guardrails on Alexa+.</p></div></li>
+          <li><span class="avatar" aria-hidden="true">VV</span><div><h3>Varad Vishwarupe</h3><p class="role">Chief Executive Officer</p><p>Varad leads the method. His Oxford DPhil, supervised by Sir Nigel Shadbolt, studies how AI systems behave once they are deployed among people, tools and rules. As a Pivotal fellow at the UK AI Security Institute he built a simulation of how automated research pipelines degrade their own evidence. Before Oxford he spent seven years building AI at Microsoft, Amazon Alexa and Google DeepMind.</p></div></li>
+          <li><span class="avatar" aria-hidden="true">SM</span><div><h3>Sasha Mitts</h3><p class="role">Head of Research</p><p>Sasha leads the expert-review arm. At Meta’s FAIR lab from 2021 to 2025 he designed and validated human evaluation for models including Segment Anything 2, and drove research on AILuminate, the language-model safety benchmark built with MLCommons. His current research asks how evaluation work should be split between people and AI.</p></div></li>
+          <li><span class="avatar" aria-hidden="true">CL</span><div><h3>Cassie Lu</h3><p class="role">Head of Agent Systems</p><p>Cassie builds the agents we test. She is a software engineer at Google DeepMind London on Gemini Deep Research, a multi-agent research system, working on agent coordination, tool use and evaluation. Before that she spent two years in Google Ads. She studied Computer Science and Economics at Duke, and is recused from any work involving Google models.</p></div></li>
+          <li><span class="avatar" aria-hidden="true">IM</span><div><h3>Ishan Maheshwari</h3><p class="role">Head of Engineering</p><p>Ishan owns the harness. He is a senior software engineer at Meta in London, building the infrastructure that lets model changes be evaluated safely before release. At Amazon he helped move Alexa’s backend to large language models and led six engineers shipping agentic workflows with guardrails on Alexa+. MSc in Computer Science, Georgia Tech.</p></div></li>
         </ul>
-        <p class="adviser small">Adviser: Prof. Sir Nigel Shadbolt</p>
+        <p class="adviser small">Adviser: Prof. Sir Nigel Shadbolt, University of Oxford, co-founder of the Open Data Institute.</p>
+        <p class="adviser small">Independence: Cassie is recused from any work on Google models; every study is pre-registered and published whatever it shows; an external methods reviewer checks each report; advisers’ and partners’ institutional ties are disclosed.</p>
       </div>
     </section>
 
