@@ -30,8 +30,13 @@
       svg.querySelectorAll('.pl-station').forEach(function (g, i) { g.style.transitionDelay = (i * 120) + 'ms'; });
       svg.querySelectorAll('.pl-loop').forEach(function (p) {
         if (!p.getTotalLength) return;
-        var len = p.getTotalLength();
-        p.style.strokeDasharray = len; p.style.strokeDashoffset = len;
+        try {
+          var len = p.getTotalLength();
+          if (len > 0) {
+            p.style.strokeDasharray = len;
+            p.style.strokeDashoffset = len;
+          }
+        } catch (err) { /* ignore hidden SVG */ }
       });
     });
     var io = new IntersectionObserver(function (entries) {
@@ -41,7 +46,7 @@
         fig.querySelectorAll('.pl-loop').forEach(function (p) { p.style.strokeDashoffset = 0; });
         io.disconnect();
       });
-    }, { threshold: 0.35 });
+    }, { threshold: 0.1 });
     io.observe(fig);
   });
 })();
