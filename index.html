@@ -40,7 +40,7 @@
             <a class="btn btn--primary" href="#study">See the first study</a>
             <a class="btn btn--ghost" href="#contact">Talk to us</a>
           </div>
-          <p class="hero-meta">Working with <b>the Open Data Institute</b>, <b>the Oxford Institute for Ethics in AI</b> and <b>SPAR</b>.</p>
+          <p class="hero-meta">Partners: <b>the Open Data Institute</b> and <b>the Oxford Institute for Ethics in AI</b>. Adviser: <b>Prof. Sir Nigel Shadbolt</b>.</p>
         </div>
         <figure class="pipeline pipeline--unknown">
 <svg class="fig-desktop pipeline-svg" viewBox="0 14 960 398" width="960" height="398" role="img" aria-labelledby="pl-title-hd pl-desc-hd" xmlns="http://www.w3.org/2000/svg">
@@ -88,7 +88,7 @@
     <section class="screen" id="why">
       <div class="container">
         <h2>Model behaviour, deployment conditions and safeguards failed together.</h2>
-        <p class="lede">The 2026 failures came where these three met, not from one broken part. Test one alone and you miss the failure, so we test them together.</p>
+        <p class="lede">The 2026 failures happened where all three met. Test one of them on its own and you miss the failure, so we test them together.</p>
         <div class="split why-split">
           <ul class="stats">
             <li><span class="num stat-num">0.89</span><div><strong>Tests are recognisable.</strong> The best models tell an evaluation transcript from real deployment almost as well as people do: 0.89 AUROC against 0.92.</div></li>
@@ -119,7 +119,7 @@
     <section class="screen" id="study">
       <div class="container">
         <h2>Monitor alone vs monitor plus expert review</h2>
-        <p class="lede">Agents do AI research tasks where some edits to evaluation code are legitimate. We vary three things. The headline number is what gets past both the monitor and the reviewer at a stated review budget; we also measure what gets wrongly blocked and what review costs.</p>
+        <p class="lede">Agents do AI research tasks where some edits to evaluation code are legitimate. We vary three things. The headline number is what gets past both the monitor and the reviewer at a stated review budget. We also measure what gets wrongly blocked and what review costs.</p>
         <figure class="pipeline pipeline--measured">
 <svg class="fig-desktop pipeline-svg" viewBox="0 56 960 414" width="960" height="414" role="img" aria-labelledby="pl-title-sd pl-desc-sd" xmlns="http://www.w3.org/2000/svg">
 <title id="pl-title-sd">First study: three contrasts on the oversight pipeline</title>
@@ -151,15 +151,58 @@
     <!-- 6 · Proof and team -->
     <section class="screen screen--paper2" id="team">
       <div class="container">
-        <h2>The team</h2>
-        <p class="proof"><span>Partners:</span><b style="color:var(--ink)">Open Data Institute</b><span aria-hidden="true">·</span><b style="color:var(--ink)">Oxford Institute for Ethics in AI</b><span aria-hidden="true">·</span><b style="color:var(--ink)">SPAR</b></p>
+        <h2>Oversight is people and tools working together. So is our team.</h2>
+        <p class="lede">Each stage of the oversight chain needs a different kind of expertise. We have one person for each stage, and an adviser who can take the evidence to the people who set policy.</p>
+        <ol class="chain-team" aria-label="Who covers each stage of oversight">
+          <li><span class="ct-stage">Agent</span><strong>Cassie</strong><span>builds the agents and tasks we test</span></li>
+          <li><span class="ct-stage">Monitor</span><strong>Ishan</strong><span>builds the harness and the monitoring pipeline</span></li>
+          <li><span class="ct-stage">Reviewer</span><strong>Sasha</strong><span>designs the human-review studies</span></li>
+          <li><span class="ct-stage">Measurement</span><strong>Varad</strong><span>runs the method and the evaluation</span></li>
+          <li><span class="ct-stage">Policy</span><strong>Sir Nigel</strong><span>carries the evidence into government and standards</span></li>
+        </ol>
         <ul class="people">
-          <li><span class="avatar" aria-hidden="true">VV</span><div><h3>Varad Vishwarupe</h3><p class="role">Co-founder and Chief Executive Officer</p><p>Varad leads the method. He is a Senior Fellow at Pivotal Research, mentored by researchers at the UK AI Security Institute, and the inaugural Computer Science Scholar at Oxford’s Institute for Ethics in AI, where his DPhil with Sir Nigel Shadbolt studies how AI behaves once it is deployed. His research introduced the Evaluation Differential, a way of measuring the gap between how models behave in evaluation and in deployment, and TRACE, an audit protocol for AI incidents that won a Best Presentation award at AIES 2026. He holds eleven granted patents and spent seven years building AI at Microsoft, Amazon Alexa and Google DeepMind.</p></div></li>
-          <li><span class="avatar" aria-hidden="true">SM</span><div><h3>Sasha Mitts</h3><p class="role">Co-founder and Head of Research</p><p>Sasha leads the expert-review arm. At Meta’s FAIR lab from 2021 to 2025 he designed and validated human evaluation for models including Segment Anything 2, and drove research on AILuminate, the language-model safety benchmark built with MLCommons. His current research asks how evaluation work should be split between people and AI.</p></div></li>
-          <li><span class="avatar" aria-hidden="true">CL</span><div><h3>Cassie Lu</h3><p class="role">Co-founder and Head of Agent Systems</p><p>Cassie builds the agents we test. She is a software engineer at Google DeepMind London, building multi-agent systems and shipping Gemini models, with work spanning agent orchestration, coordination and post-training. She is recused from any work involving Google models.</p></div></li>
-          <li><span class="avatar" aria-hidden="true">IM</span><div><h3>Ishan Maheshwari</h3><p class="role">Head of Engineering</p><p>Ishan owns the harness. He is a senior software engineer at Meta in London, building the infrastructure that lets model changes be evaluated safely before release. At Amazon he helped move Alexa’s backend to large language models and led six engineers shipping agentic workflows with guardrails on Alexa+. MSc in Computer Science, Georgia Tech.</p></div></li>
+          <li><img class="photo" src="assets/varad-vishwarupe.jpg" alt="Varad Vishwarupe" width="72" height="72" loading="lazy" /><div><h3>Varad Vishwarupe</h3><p class="role">Co-founder and Chief Executive Officer</p>
+            <ul class="bio">
+              <li>Seven years building AI products at Microsoft, Amazon and Google DeepMind, including work on Alexa’s 20-billion-parameter Teacher Model.</li>
+              <li>PhD at Oxford with Sir Nigel Shadbolt on ethics and human-centred AI: how AI systems behave once they are deployed among people, tools and rules. Inaugural Computer Science Scholar at the Institute for Ethics in AI.</li>
+              <li>Senior Fellow at Pivotal Research, working with mentors from the UK AI Security Institute, where he built a simulation of how automated research pipelines drift.</li>
+              <li>Author of the Evaluation Differential and of TRACE, an audit protocol for AI incidents that received a Best Paper Honorable Mention at AIES 2026. Eleven granted patents.</li>
+            </ul></div></li>
+          <li><img class="photo" src="assets/sasha-mitts.jpg" alt="Sasha Mitts" width="72" height="72" loading="lazy" /><div><h3>Sasha Mitts</h3><p class="role">Co-founder and Head of Research</p>
+            <ul class="bio">
+              <li>Four years at Meta’s FAIR lab designing and validating human evaluation, for models including Segment Anything 2 and for AILuminate, the language-model safety benchmark built with MLCommons.</li>
+              <li>Studies how evaluation work should be divided between people and AI, with interview and survey research on who should judge what.</li>
+              <li>At OVL he designs the human-review side of every study: who the reviewers are, what they see, and how their judgements are measured.</li>
+            </ul></div></li>
+          <li><span class="avatar" aria-hidden="true">CL</span><div><h3>Cassie Lu</h3><p class="role">Co-founder and Head of Agent Systems</p>
+            <ul class="bio">
+              <li>Software engineer at Google DeepMind London, building multi-agent systems and shipping Gemini models. Her work covers agent orchestration, coordination and post-training.</li>
+              <li>At OVL she builds the agents and tasks that go into the harness, so the studies test the kind of systems labs run today.</li>
+              <li>She takes no part in any work involving Google models.</li>
+            </ul></div></li>
+          <li><img class="photo" src="assets/ishan-maheshwari.jpg" alt="Ishan Maheshwari" width="72" height="72" loading="lazy" /><div><h3>Ishan Maheshwari</h3><p class="role">Head of Engineering</p>
+            <ul class="bio">
+              <li>Senior software engineer at Meta in London, building the infrastructure that lets model changes be evaluated safely before release.</li>
+              <li>At Amazon he helped move Alexa’s backend to large language models and led a team of six engineers shipping Alexa+ agents with guardrails.</li>
+              <li>At OVL he builds the harness, the monitoring pipeline and the logging that makes every run reproducible. MSc in Computer Science, Georgia Tech.</li>
+            </ul></div></li>
         </ul>
-        <p class="adviser small">Adviser: Prof. Sir Nigel Shadbolt, University of Oxford, co-founder of the Open Data Institute.</p>
+
+        <div class="adviser-block">
+          <div class="adviser-head"><img class="adviser-photo" src="assets/nigel-shadbolt.jpg" alt="Prof. Sir Nigel Shadbolt" width="88" height="88" loading="lazy" /><div><h3>Prof. Sir Nigel Shadbolt</h3><p class="role">Adviser · confirmed</p></div></div>
+          <p>Principal of Jesus College and Professor of Computing Science at the University of Oxford. He co-founded the Open Data Institute with Sir Tim Berners-Lee in 2012 and chairs it today. In 2009 the Prime Minister appointed him Information Advisor, and he led the creation of data.gov.uk. In 2025 he was appointed to the Council for Science and Technology, the body that advises the Prime Minister and Cabinet on science and technology. He is a Fellow of the Royal Society and of the Royal Academy of Engineering.</p>
+          <p>Our studies are meant to change how agents are permitted and reviewed. Sir Nigel’s seat on the Council and his role at the ODI give that evidence a route into UK policy and into open standards.</p>
+          <p class="small"><a href="https://www.gov.uk/government/organisations/council-for-science-and-technology/about/membership" target="_blank" rel="noopener">Council for Science and Technology membership</a> · <a href="https://en.wikipedia.org/wiki/Nigel_Shadbolt" target="_blank" rel="noopener">Wikipedia</a></p>
+        </div>
+
+        <div class="partners">
+          <h3>Partners</h3>
+          <div class="grid-3">
+            <article class="card"><p class="status">Confirmed</p><h3>Open Data Institute</h3><p>Working with us so that Oversight Validity Reports become an open, published format that other organisations can adopt and check.</p></article>
+            <article class="card"><p class="status">Confirmed</p><h3>Oxford Institute for Ethics in AI</h3><p>Academic partner and the Oxford research base for the first study.</p></article>
+            <article class="card"><p class="status status--use">Already using the harness</p><h3>SPAR</h3><p>Two research teams in the Fall 2026 round of SPAR, the mentorship programme run by Kairos, are running our harness. They are its first outside users.</p></article>
+          </div>
+        </div>
       </div>
     </section>
 

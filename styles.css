@@ -186,7 +186,7 @@ h2 + .lede { margin-top: 20px; }
 .proof .num { font-size: 1rem; color: var(--ink); }
 .people { list-style: none; margin: 48px 0 0; padding: 0; display: grid; gap: 32px; }
 @media (min-width: 720px) { .people { grid-template-columns: repeat(2, 1fr); gap: 36px 48px; } }
-.people li { display: flex; gap: 18px; align-items: flex-start; }
+.people > li { display: flex; gap: 18px; align-items: flex-start; }
 .avatar { flex-shrink: 0; width: 60px; height: 60px; border-radius: 50%; display: grid; place-items: center; background: var(--blue-tint); color: var(--blue-text); font: 700 1.0625rem/1 var(--font-head); letter-spacing: .02em; }
 .people h3 { font-size: 1.25rem; }
 .people .role { color: var(--blue-text); font-weight: 600; font-size: 0.9375rem; margin: 2px 0 6px; }
@@ -337,7 +337,7 @@ h2 + .lede { margin-top: 20px; }
 .hero-meta b { color: var(--fg); font-weight: 600; }
 
 /* ===== Team ===== */
-.people li { padding: 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
+.people > li { padding: 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
 .proof b { color: var(--fg); }
 .adviser { color: var(--fg); }
 
@@ -347,3 +347,42 @@ h2 + .lede { margin-top: 20px; }
 .grid-2 { display: grid; gap: 16px; margin-top: 28px; }
 @media (min-width: 720px) { .grid-2 { grid-template-columns: repeat(2, 1fr); } }
 .case-cards h3 { color: var(--fg); }
+
+/* ===== Justified body text ===== */
+p, .lede, li, td, .hero-meta, .problem-close, .stats li div { text-align: justify; text-align-last: left; hyphens: auto; -webkit-hyphens: auto; }
+.nav a, .btn, .role, .status, .eyebrow, .incident-date, .small, th, h1, h2, h3, .proof, .chain-team li { text-align: left; hyphens: manual; }
+
+/* ===== Who covers each stage ===== */
+.chain-team { list-style: none; margin: 40px 0 0; padding: 0; display: grid; gap: 10px; counter-reset: none; }
+@media (min-width: 900px) { .chain-team { grid-template-columns: repeat(5, 1fr); gap: 12px; } }
+.chain-team li { position: relative; display: flex; flex-direction: column; gap: 4px; padding: 18px 18px 18px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; font-size: 0.9375rem; line-height: 1.4; }
+.chain-team li::before { content: ""; position: absolute; left: 0; top: 18px; bottom: 18px; width: 3px; border-radius: 3px; background: var(--blue); }
+.chain-team li:last-child::before { background: var(--accent); }
+.chain-team .ct-stage { font: 700 0.75rem/1 var(--font-head); letter-spacing: 0.14em; text-transform: uppercase; color: var(--blue-text); }
+.chain-team li:last-child .ct-stage { color: var(--accent-text); }
+.chain-team strong { color: var(--fg); font-size: 1.0625rem; }
+.chain-team span:last-child { color: var(--muted); }
+@media (min-width: 900px) {
+  .chain-team li:not(:last-child)::after { content: ""; position: absolute; right: -9px; top: 50%; width: 6px; height: 6px; border-top: 2px solid var(--line-strong); border-right: 2px solid var(--line-strong); transform: translateY(-50%) rotate(45deg); }
+}
+
+/* ===== Bios as bullets ===== */
+.bio { margin: 8px 0 0; padding-left: 18px; }
+.bio li { font-size: 0.9375rem; line-height: 1.5; margin-top: 8px; color: var(--text); }
+.bio li::marker { color: var(--blue); }
+
+/* ===== Adviser ===== */
+.adviser-block { margin-top: 48px; padding: 32px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
+.adviser-head { display: flex; gap: 18px; align-items: center; }
+.adviser-head .avatar { background: var(--fg); color: var(--bg); }
+.adviser-head h3 { font-size: 1.375rem; }
+.adviser-block p { margin-top: 16px; font-size: 1rem; line-height: 1.55; max-width: 72ch; }
+.adviser-block p.small { margin-top: 12px; }
+
+/* ===== Partners ===== */
+.partners { margin-top: 48px; }
+.partners > h3 { font-size: 1.375rem; margin-bottom: 20px; }
+.status { font: 700 0.75rem/1 var(--font-head); letter-spacing: 0.14em; text-transform: uppercase; color: var(--blue-text); margin-bottom: 10px; }
+.status--use { color: var(--accent-text); }
+.adviser-photo { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 2px solid var(--line-strong); }
+.people .photo { flex-shrink: 0; width: 72px; height: 72px; border-radius: 50%; object-fit: cover; border: 2px solid var(--line-strong); }

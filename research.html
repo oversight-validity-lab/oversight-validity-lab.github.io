@@ -97,7 +97,7 @@
   <div class="container">
     <h2 id="incident-h">Rebuilding an incident</h2>
     <div class="research-prose">
-      <p>We take a failure mechanism from a public 2026 incident, starting with AISI / Mythos 5, rebuild its deployment conditions as closely as the disclosures allow, and test whether the mechanism recurs and whether our oversight catches it. This tells us about the mechanism, not about what caused the original incident.</p>
+      <p>We take a failure mechanism from a public 2026 incident, starting with AISI / Mythos 5, rebuild its deployment conditions as closely as the disclosures allow, and test whether the mechanism recurs and whether our oversight catches it. The result shows whether the mechanism exists under those conditions. What caused the original incident is a separate question, and one for the people who were there.</p>
     </div>
   </div>
 </section>
@@ -113,27 +113,27 @@
         <tr><td data-label="What we ship">A reporting template, offered as a draft standard</td><td data-label="Who uses it">Regulators and standards bodies (UK AISI, EU AI Office, any future US incident board)</td><td data-label="What changes">Incident reporting and conformity assessment ask for evidence from deployment conditions</td></tr>
       </tbody>
     </table>
-    <p class="research-closing">Year one should end with at least one named decision changed, or a recorded reason it was not.</p>
+    <p class="research-closing">By the end of year one, at least one named decision should have changed because of this evidence. If none has, we publish why.</p>
   </div>
 </section>
 
 <section class="screen research-section" id="landscape" aria-labelledby="landscape-h">
   <div class="container">
     <h2 id="landscape-h">What others test, and what we add</h2>
-    <p class="research-note">Real failures happen where the model, the deployment conditions and the safeguards meet, so testing one part at a time can miss them. Each group below tests one part well; we test how the parts perform together, and every result we produce is open for them to reuse.</p>
+    <p class="research-note">Real failures happen where the model, the deployment conditions and the safeguards meet, so testing one part at a time can miss them. Each group below tests one part well. We test how the parts perform together, and every result we produce is open for them to reuse.</p>
     <table class="table research-table">
       <thead><tr><th scope="col">Organisation</th><th scope="col">What they test</th><th scope="col">What we add</th></tr></thead>
       <tbody>
-        <tr><td data-label="Organisation">METR</td><td data-label="What they test">Capabilities, frontier risk, independent incident investigation</td><td data-label="What we add">Controlled measures of what monitors and reviewers miss; we build toward METR's access framework for incident work</td></tr>
+        <tr><td data-label="Organisation">METR</td><td data-label="What they test">Capabilities, frontier risk, independent incident investigation</td><td data-label="What we add">Controlled measures of what monitors and reviewers miss. Privileged-access incident investigation stays with METR, and we are building toward their access framework with them</td></tr>
         <tr><td data-label="Organisation">Redwood Research</td><td data-label="What they test">AI control protocols and monitor red-teaming</td><td data-label="What we add">Their Auditing Sabotage Bench found the best auditors, AI-assisted humans included, reached 0.77 AUROC on sabotaged research code. We add how much expert review is worth as permissions and task framing change, checked with a workflow owner</td></tr>
-        <tr><td data-label="Organisation">Apollo Research</td><td data-label="What they test">Scheming and evaluation awareness; flagged-case handling in labs</td><td data-label="What we add">Reviewer-arrangement comparisons on tasks anyone can re-run</td></tr>
-        <tr><td data-label="Organisation">AVERI</td><td data-label="What they test">Audit standards; meta-evaluation of labs' safety tests</td><td data-label="What we add">A reusable experiment auditors can run; a possible host</td></tr>
-        <tr><td data-label="Organisation">Tara Research</td><td data-label="What they test">Agentic honesty; mitigations under a common protocol</td><td data-label="What we add">We coordinate on benchmark reuse before building anything overlapping</td></tr>
-        <tr><td data-label="Organisation">UK AISI</td><td data-label="What they test">Government evaluations; EvalDetectBench; the Inspect framework</td><td data-label="What we add">An Inspect-compatible harness; AISI is a natural user of the results</td></tr>
+        <tr><td data-label="Organisation">Apollo Research</td><td data-label="What they test">Scheming and evaluation awareness, and how labs handle flagged cases</td><td data-label="What we add">Reviewer-arrangement comparisons on tasks anyone can re-run</td></tr>
+        <tr><td data-label="Organisation">AVERI</td><td data-label="What they test">Audit standards and the auditing of labs' own safety tests</td><td data-label="What we add">A reusable experiment that auditors can run themselves</td></tr>
+        <tr><td data-label="Organisation">Tara Research</td><td data-label="What they test">Honesty in agents, and mitigations tested under one shared protocol</td><td data-label="What we add">We coordinate on benchmark reuse before building anything overlapping</td></tr>
+        <tr><td data-label="Organisation">UK AISI</td><td data-label="What they test">Government evaluations, EvalDetectBench and the Inspect framework</td><td data-label="What we add">An Inspect-compatible harness that AISI can run directly, and results written for their decisions</td></tr>
         <tr><td data-label="Organisation">Sampura Research</td><td data-label="What they test">Human-plus-AI judges, built and hill-climbed on a public leaderboard</td><td data-label="What we add">Whether oversight arrangements, judges included, hold under deployment conditions</td></tr>
       </tbody>
     </table>
-    <p class="small research-note">Left to the people already doing it well: capability evaluations, scheming evaluations, meta-evaluation of lab test sets, honesty suites. We feed them; we do not repeat them.</p>
+    <p class="small research-note">Capability evaluations, scheming evaluations, audits of lab test sets and honesty suites stay with the groups already doing them well. Our results feed into their work.</p>
   </div>
 </section>
 
@@ -142,13 +142,13 @@
     <h2 id="plan-h">The first eighteen months</h2>
     <p class="lede">Gates on evidence, execution and demand, with a pivot ready at each one.</p>
     <ol class="research-steps">
-      <li><span class="research-step-label">Months 0–6</span><span class="research-step-text">Entity, governance and recusal agreement in place. Harness v0.1 public with a reproducible example run. Study 1 pre-registered on OSF. Month-3 gate: one complete oversight episode runs end to end and a second person reproduces it; engineering lead in post; a named decision owner in writing.</span></li>
+      <li><span class="research-step-label">Months 0–6</span><span class="research-step-text">Entity, governance and recusal agreement in place. Harness v0.1 public with a reproducible example run. Study 1 pre-registered on OSF. By month 3, one complete oversight episode runs end to end and a second person reproduces it, the engineering lead is in post, and a named decision owner has confirmed in writing.</span></li>
       <li><span class="research-step-label">Months 6–12</span><span class="research-step-text">Oversight Validity Report #1 with effect sizes and the restricted claim. A brief for lab safety teams and AISI. The incident-inspired experiment run and written up.</span></li>
       <li class="research-checkpoint"><span class="research-step-label">Months 12–18</span><span class="research-step-text">Decision pilot with a lab or evaluator: the memo and whether it changed anything. Harness v1.0 with two external users. A peer-reviewed submission. Study 2 pre-registered. Seed application.</span></li>
     </ol>
     <h3>Where we would pivot</h3>
     <p class="research-note" style="margin-top:0"><strong>If the evidence points elsewhere.</strong> A small, stable cue effect at month 3 means the eval-recognition axis becomes a monitoring service and the configuration and human-review axes carry the mission. Disclosures too thin to reconstruct mean the incident programme becomes a disclosure standard and the METR partnership the priority. Either way, a published result and a sharper programme.</p>
-    <p class="research-note"><strong>If demand comes from a different door.</strong> If by month 12 labs are slow to adopt but AISI, evaluators or deployers are pulling, we re-centre on them: the harness becomes their standard test, the reports their decision briefs. The month-12 review asks who is using the evidence and moves the team toward them.</p>
+    <p class="research-note"><strong>If demand comes from a different door.</strong> If by month 12 labs are slow to adopt but AISI, evaluators or deployers are pulling, we move the work toward them. The harness becomes their standard test and the reports become their decision briefs. The month-12 review asks who is using the evidence and moves the team toward them.</p>
   </div>
 </section>
 
