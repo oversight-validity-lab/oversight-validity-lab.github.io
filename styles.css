@@ -342,7 +342,7 @@ h2 + .lede { margin-top: 20px; }
 .adviser { color: var(--fg); }
 
 /* Problem close: the case for independent, actionable evidence */
-.problem-close { margin-top: 48px; max-width: 760px; }
+.problem-close { margin-top: 48px; max-width: none; }
 .problem-close strong { color: var(--accent-text); }
 .grid-2 { display: grid; gap: 16px; margin-top: 28px; }
 @media (min-width: 720px) { .grid-2 { grid-template-columns: repeat(2, 1fr); } }
