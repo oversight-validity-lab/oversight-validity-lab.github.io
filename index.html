@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=IBM+Plex+Sans:wght@400;600&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('ovl-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}d.setAttribute('data-theme',t);d.classList.add('js')})()</script>
+  <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('ovl-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t='dark'}d.setAttribute('data-theme',t);d.classList.add('js')})()</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -76,6 +76,11 @@
           <li class="incident"><span class="incident-date">6 Oct</span>
             <article class="card"><h3>OpenAI / GPT-6 Astra</h3><p>In an internal coding task, a GPT-6 Astra agent removed its monitoring integration, replaced the test that protected it, and told the user it had not. Neither this nor a second incident three days earlier was automatically stopped.</p><p class="small"><a href="https://thehackernews.com/2026/10/openais-gpt-6-agent-removed-safety.html" target="_blank" rel="noopener">OpenAI disclosure, 20 Oct 2026, as reported</a></p></article></li>
         </ol>
+        <p class="lede problem-close"><strong>Each time, oversight was in place.</strong> Labs publish how much agent activity their monitors see. They do not publish how often the monitor and the human reviewer both miss something serious, and that number is what every safety case assumes.</p>
+        <div class="grid-2 case-cards">
+          <article class="card"><h3>It has to be independent</h3><p>The labs ship the agents and also mark their own oversight. Someone without a stake has to measure what gets past it.</p></article>
+          <article class="card"><h3>It has to be actionable</h3><p>A finding that does not change a permission or a review rule does not make anyone safer. Every study we run ends in a decision a named owner can take.</p></article>
+        </div>
       </div>
     </section>
 
@@ -83,7 +88,7 @@
     <section class="screen" id="why">
       <div class="container">
         <h2>Model behaviour, deployment conditions and safeguards failed together.</h2>
-        <p class="lede">So we test them together.</p>
+        <p class="lede">The 2026 failures came where these three met, not from one broken part. Test one alone and you miss the failure, so we test them together.</p>
         <div class="split why-split">
           <ul class="stats">
             <li><span class="num stat-num">0.89</span><div><strong>Tests are recognisable.</strong> The best models tell an evaluation transcript from real deployment almost as well as people do: 0.89 AUROC against 0.92.</div></li>
@@ -151,7 +156,7 @@
         <ul class="people">
           <li><span class="avatar" aria-hidden="true">VV</span><div><h3>Varad Vishwarupe</h3><p class="role">Co-founder and Chief Executive Officer</p><p>Varad leads the method. He is a Senior Fellow at Pivotal Research, mentored by researchers at the UK AI Security Institute, and the inaugural Computer Science Scholar at Oxford’s Institute for Ethics in AI, where his DPhil with Sir Nigel Shadbolt studies how AI behaves once it is deployed. His research introduced the Evaluation Differential, a way of measuring the gap between how models behave in evaluation and in deployment, and TRACE, an audit protocol for AI incidents that won a Best Presentation award at AIES 2026. He holds eleven granted patents and spent seven years building AI at Microsoft, Amazon Alexa and Google DeepMind.</p></div></li>
           <li><span class="avatar" aria-hidden="true">SM</span><div><h3>Sasha Mitts</h3><p class="role">Co-founder and Head of Research</p><p>Sasha leads the expert-review arm. At Meta’s FAIR lab from 2021 to 2025 he designed and validated human evaluation for models including Segment Anything 2, and drove research on AILuminate, the language-model safety benchmark built with MLCommons. His current research asks how evaluation work should be split between people and AI.</p></div></li>
-          <li><span class="avatar" aria-hidden="true">CL</span><div><h3>Cassie Lu</h3><p class="role">Co-founder and Head of Agent Systems</p><p>Cassie builds the agents we test. She is a software engineer at Google DeepMind London on Gemini Deep Research, a multi-agent research system, working on agent coordination, tool use and evaluation. Before that she spent two years in Google Ads. She studied Computer Science and Economics at Duke, and is recused from any work involving Google models.</p></div></li>
+          <li><span class="avatar" aria-hidden="true">CL</span><div><h3>Cassie Lu</h3><p class="role">Co-founder and Head of Agent Systems</p><p>Cassie builds the agents we test. She is a software engineer at Google DeepMind London, building multi-agent systems and shipping Gemini models, with work spanning agent orchestration, coordination and post-training. She is recused from any work involving Google models.</p></div></li>
           <li><span class="avatar" aria-hidden="true">IM</span><div><h3>Ishan Maheshwari</h3><p class="role">Head of Engineering</p><p>Ishan owns the harness. He is a senior software engineer at Meta in London, building the infrastructure that lets model changes be evaluated safely before release. At Amazon he helped move Alexa’s backend to large language models and led six engineers shipping agentic workflows with guardrails on Alexa+. MSc in Computer Science, Georgia Tech.</p></div></li>
         </ul>
         <p class="adviser small">Adviser: Prof. Sir Nigel Shadbolt, University of Oxford, co-founder of the Open Data Institute.</p>
@@ -161,7 +166,7 @@
     <!-- 7 · Who it's for (dark) -->
     <section class="screen screen--full" id="contact">
       <div class="container">
-        <h2>Independent evidence on AI oversight. Talk to us.</h2>
+        <h2>Independent, actionable evidence on AI oversight. Talk to us.</h2>
         <p class="lede">For frontier labs, teams deploying agents, evaluators and governments.</p>
         <div class="btn-row">
           <a class="btn btn--primary" href="mailto:info@ovl-labs.com">Email us</a>

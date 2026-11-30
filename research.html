@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=IBM+Plex+Sans:wght@400;600&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('ovl-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}d.setAttribute('data-theme',t);d.classList.add('js')})()</script>
+  <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('ovl-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t='dark'}d.setAttribute('data-theme',t);d.classList.add('js')})()</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -120,6 +120,7 @@
 <section class="screen research-section" id="landscape" aria-labelledby="landscape-h">
   <div class="container">
     <h2 id="landscape-h">What others test, and what we add</h2>
+    <p class="research-note">Real failures happen where the model, the deployment conditions and the safeguards meet, so testing one part at a time can miss them. Each group below tests one part well; we test how the parts perform together, and every result we produce is open for them to reuse.</p>
     <table class="table research-table">
       <thead><tr><th scope="col">Organisation</th><th scope="col">What they test</th><th scope="col">What we add</th></tr></thead>
       <tbody>
