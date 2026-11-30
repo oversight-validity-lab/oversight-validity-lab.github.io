@@ -1,3 +1,22 @@
+// Theme toggle: light (blue on white) or dark (white on navy), remembered per visitor.
+(function () {
+  var btn = document.querySelector('.theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  function label() {
+    var dark = root.getAttribute('data-theme') === 'dark';
+    btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+  }
+  label();
+  btn.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('ovl-theme', next); } catch (e) {}
+    label();
+  });
+})();
+
 // Two small motions, both skipped when the system's reduced-motion setting is on.
 // 1. Hero: the "?" exits fade in last (pure CSS, see styles.css).
 // 2. First study: the diagram's stations rise in, 120 ms apart, then the

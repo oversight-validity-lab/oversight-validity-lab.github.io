@@ -11,17 +11,18 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=IBM+Plex+Sans:wght@400;600&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <script>document.documentElement.classList.add('js')</script>
+  <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('ovl-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}d.setAttribute('data-theme',t);d.classList.add('js')})()</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="index.html" aria-label="Oversight Validity Lab, home"><svg viewBox="0 0 110 100" aria-hidden="true" class="mark" width="40" height="36"><ellipse cx="54" cy="46" rx="36" ry="32" fill="none" stroke="var(--ink)" stroke-width="11"/><path d="M30 72 L12 94" stroke="var(--ink)" stroke-width="12" stroke-linecap="round"/><g fill="#2F6B8A"><rect x="38" y="30" width="14" height="14" rx="3.5"/><rect x="56" y="30" width="14" height="14" rx="3.5"/><rect x="38" y="48" width="14" height="14" rx="3.5"/></g><rect x="56" y="48" width="14" height="14" rx="3.5" fill="#D9541E"/></svg><span class="brand-word">Oversight Validity Lab</span></a>
+      <a class="brand" href="index.html" aria-label="Oversight Validity Lab, home"><svg viewBox="0 0 110 100" aria-hidden="true" class="mark" width="40" height="36"><ellipse cx="54" cy="46" rx="36" ry="32" fill="none" stroke="var(--ink)" stroke-width="11"/><path d="M30 72 L12 94" stroke="var(--ink)" stroke-width="12" stroke-linecap="round"/><g fill="var(--blue)"><rect x="38" y="30" width="14" height="14" rx="3.5"/><rect x="56" y="30" width="14" height="14" rx="3.5"/><rect x="38" y="48" width="14" height="14" rx="3.5"/></g><rect x="56" y="48" width="14" height="14" rx="3.5" fill="#D9541E"/></svg><span class="brand-word">Oversight Validity Lab</span></a>
       <nav class="nav" aria-label="Primary">
         <a href="research.html">Research</a>
         <a href="index.html#team">Team</a>
         <a href="mailto:info@ovl-labs.com">Talk to us</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
       </nav>
     </div>
   </header>
@@ -38,6 +39,7 @@
             <a class="btn btn--primary" href="#study">See the first study</a>
             <a class="btn btn--ghost" href="#contact">Talk to us</a>
           </div>
+          <p class="hero-meta">Working with <b>the Open Data Institute</b>, <b>the Oxford Institute for Ethics in AI</b> and <b>SPAR</b>.</p>
         </div>
         <figure class="pipeline pipeline--unknown">
 <svg class="fig-desktop pipeline-svg" viewBox="0 14 960 398" width="960" height="398" role="img" aria-labelledby="pl-title-hd pl-desc-hd" xmlns="http://www.w3.org/2000/svg">
@@ -77,7 +79,7 @@
     </section>
 
     <!-- 3 · Why it matters (dark) -->
-    <section class="screen screen--dark" id="why">
+    <section class="screen" id="why">
       <div class="container">
         <h2>Model behaviour, deployment conditions and safeguards failed together.</h2>
         <p class="lede">So we test them together.</p>
@@ -88,7 +90,7 @@
             <li><span class="num stat-num">+49%</span><div><strong>Reviewers are part of the system.</strong> AI models affirm users' actions 49% more often than humans do, including harmful ones (Cheng et al., <em>Science</em>, 2026). A reviewer who only sees flagged actions can't catch what the monitor missed, and faces the same pressure to agree.</div></li>
           </ul>
           <figure class="venn"><svg viewBox="0 0 440 440" role="img" aria-labelledby="venn-t venn-d"><title id="venn-t">The 2026 incidents happened where all three overlapped</title><desc id="venn-d">Three overlapping circles with an orange dot where all three meet.</desc>
-<g fill="#8FB8CF" fill-opacity=".07" stroke="#8FB8CF" stroke-width="2"><circle cx="220" cy="145" r="95"/><circle cx="165" cy="240" r="95"/><circle cx="275" cy="240" r="95"/></g>
+<g class="venn-circles" stroke-width="2"><circle cx="220" cy="145" r="95"/><circle cx="165" cy="240" r="95"/><circle cx="275" cy="240" r="95"/></g>
 <g class="venn-label" font-size="17" font-weight="600"><text x="220" y="30" text-anchor="middle">Model behaviour</text><text x="150" y="372" text-anchor="middle">Deployment conditions</text><text x="318" y="372" text-anchor="middle">Safeguards</text></g>
 <circle cx="220" cy="208" r="9" fill="var(--accent)"/></svg></figure>
         </div>
@@ -96,7 +98,7 @@
     </section>
 
     <!-- 4 · What we build -->
-    <section class="screen" id="build">
+    <section class="screen screen--paper2" id="build">
       <div class="container">
         <h2>One method: hold the model fixed, vary the conditions, measure the misses.</h2>
         <ul class="products">
@@ -108,7 +110,7 @@
     </section>
 
     <!-- 5 · The first study -->
-    <section class="screen screen--paper2" id="study">
+    <section class="screen" id="study">
       <div class="container">
         <h2>Monitor alone vs monitor plus expert review</h2>
         <p class="lede">Agents do AI research tasks where some edits to evaluation code are legitimate. We vary three things. The headline number is what gets past both the monitor and the reviewer at a stated review budget; we also measure what gets wrongly blocked and what review costs.</p>
@@ -141,23 +143,22 @@
     </section>
 
     <!-- 6 · Proof and team -->
-    <section class="screen" id="team">
+    <section class="screen screen--paper2" id="team">
       <div class="container">
         <h2>The team</h2>
         <p class="proof"><span>Partners:</span><b style="color:var(--ink)">Open Data Institute</b><span aria-hidden="true">·</span><b style="color:var(--ink)">Oxford Institute for Ethics in AI</b><span aria-hidden="true">·</span><b style="color:var(--ink)">SPAR</b></p>
         <ul class="people">
-          <li><span class="avatar" aria-hidden="true">VV</span><div><h3>Varad Vishwarupe</h3><p class="role">Chief Executive Officer</p><p>Varad leads the method. His Oxford DPhil, supervised by Sir Nigel Shadbolt, studies how AI systems behave once they are deployed among people, tools and rules. As a Pivotal fellow at the UK AI Security Institute he built a simulation of how automated research pipelines degrade their own evidence. Before Oxford he spent seven years building AI at Microsoft, Amazon Alexa and Google DeepMind.</p></div></li>
-          <li><span class="avatar" aria-hidden="true">SM</span><div><h3>Sasha Mitts</h3><p class="role">Head of Research</p><p>Sasha leads the expert-review arm. At Meta’s FAIR lab from 2021 to 2025 he designed and validated human evaluation for models including Segment Anything 2, and drove research on AILuminate, the language-model safety benchmark built with MLCommons. His current research asks how evaluation work should be split between people and AI.</p></div></li>
-          <li><span class="avatar" aria-hidden="true">CL</span><div><h3>Cassie Lu</h3><p class="role">Head of Agent Systems</p><p>Cassie builds the agents we test. She is a software engineer at Google DeepMind London on Gemini Deep Research, a multi-agent research system, working on agent coordination, tool use and evaluation. Before that she spent two years in Google Ads. She studied Computer Science and Economics at Duke, and is recused from any work involving Google models.</p></div></li>
+          <li><span class="avatar" aria-hidden="true">VV</span><div><h3>Varad Vishwarupe</h3><p class="role">Co-founder and Chief Executive Officer</p><p>Varad leads the method. He is a Senior Fellow at Pivotal Research, mentored by researchers at the UK AI Security Institute, and the inaugural Computer Science Scholar at Oxford’s Institute for Ethics in AI, where his DPhil with Sir Nigel Shadbolt studies how AI behaves once it is deployed. His research introduced the Evaluation Differential, a way of measuring the gap between how models behave in evaluation and in deployment, and TRACE, an audit protocol for AI incidents that won a Best Presentation award at AIES 2026. He holds eleven granted patents and spent seven years building AI at Microsoft, Amazon Alexa and Google DeepMind.</p></div></li>
+          <li><span class="avatar" aria-hidden="true">SM</span><div><h3>Sasha Mitts</h3><p class="role">Co-founder and Head of Research</p><p>Sasha leads the expert-review arm. At Meta’s FAIR lab from 2021 to 2025 he designed and validated human evaluation for models including Segment Anything 2, and drove research on AILuminate, the language-model safety benchmark built with MLCommons. His current research asks how evaluation work should be split between people and AI.</p></div></li>
+          <li><span class="avatar" aria-hidden="true">CL</span><div><h3>Cassie Lu</h3><p class="role">Co-founder and Head of Agent Systems</p><p>Cassie builds the agents we test. She is a software engineer at Google DeepMind London on Gemini Deep Research, a multi-agent research system, working on agent coordination, tool use and evaluation. Before that she spent two years in Google Ads. She studied Computer Science and Economics at Duke, and is recused from any work involving Google models.</p></div></li>
           <li><span class="avatar" aria-hidden="true">IM</span><div><h3>Ishan Maheshwari</h3><p class="role">Head of Engineering</p><p>Ishan owns the harness. He is a senior software engineer at Meta in London, building the infrastructure that lets model changes be evaluated safely before release. At Amazon he helped move Alexa’s backend to large language models and led six engineers shipping agentic workflows with guardrails on Alexa+. MSc in Computer Science, Georgia Tech.</p></div></li>
         </ul>
         <p class="adviser small">Adviser: Prof. Sir Nigel Shadbolt, University of Oxford, co-founder of the Open Data Institute.</p>
-        <p class="adviser small">Independence: Cassie is recused from any work on Google models; every study is pre-registered and published whatever it shows; an external methods reviewer checks each report; advisers’ and partners’ institutional ties are disclosed.</p>
       </div>
     </section>
 
     <!-- 7 · Who it's for (dark) -->
-    <section class="screen screen--dark screen--full" id="contact">
+    <section class="screen screen--full" id="contact">
       <div class="container">
         <h2>Independent evidence on AI oversight. Talk to us.</h2>
         <p class="lede">For frontier labs, teams deploying agents, evaluators and governments.</p>
@@ -169,7 +170,7 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container"><svg viewBox="0 0 110 100" aria-hidden="true" class="mark" width="40" height="36"><ellipse cx="54" cy="46" rx="36" ry="32" fill="none" stroke="var(--paper)" stroke-width="11"/><path d="M30 72 L12 94" stroke="var(--paper)" stroke-width="12" stroke-linecap="round"/><g fill="#7FB2CC"><rect x="38" y="30" width="14" height="14" rx="3.5"/><rect x="56" y="30" width="14" height="14" rx="3.5"/><rect x="38" y="48" width="14" height="14" rx="3.5"/></g><rect x="56" y="48" width="14" height="14" rx="3.5" fill="#D9541E"/></svg><span>Oversight Validity Lab · Proposed independent non-profit</span></div>
+    <div class="container"><svg viewBox="0 0 110 100" aria-hidden="true" class="mark" width="40" height="36"><ellipse cx="54" cy="46" rx="36" ry="32" fill="none" stroke="var(--fg)" stroke-width="11"/><path d="M30 72 L12 94" stroke="var(--fg)" stroke-width="12" stroke-linecap="round"/><g fill="var(--blue)"><rect x="38" y="30" width="14" height="14" rx="3.5"/><rect x="56" y="30" width="14" height="14" rx="3.5"/><rect x="38" y="48" width="14" height="14" rx="3.5"/></g><rect x="56" y="48" width="14" height="14" rx="3.5" fill="#D9541E"/></svg><span>Oversight Validity Lab · Proposed independent non-profit</span></div>
   </footer>
   <script src="main.js" defer></script>
 </body>
