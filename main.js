@@ -99,3 +99,12 @@
   }, { threshold: 0.4 });
   io.observe(path.closest('figure'));
 })();
+
+// Opening film: plays muted on arrival; one tap turns the sound on.
+(function () {
+  var v = document.getElementById('film-video'), b = document.getElementById('film-sound');
+  if (!v || !b) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); }
+  b.addEventListener('click', function () { v.muted = false; v.currentTime = v.currentTime < 3 ? 0 : v.currentTime; v.play(); b.hidden = true; });
+  v.addEventListener('volumechange', function () { if (!v.muted) b.hidden = true; });
+})();

@@ -28,6 +28,12 @@
     </div>
   </header>
   <main id="main">
+    <section class="film" id="film" aria-label="Two-minute film">
+      <div class="film-frame">
+        <video id="film-video" src="assets/ovl-film.mp4" poster="assets/ovl-film-poster.jpg" autoplay muted playsinline preload="metadata" controls></video>
+        <button class="film-sound" id="film-sound" type="button">Turn sound on</button>
+      </div>
+    </section>
     <!-- 1 · Hero -->
     <section class="screen screen--full hero" id="top">
       <div class="container split">
@@ -69,14 +75,14 @@
         <h2>In 2025 and 2026, AI agents got past oversight</h2>
         <!-- deck uses: "In 2026 the rogue deployment stopped being hypothetical" (changed: both named incidents were evaluations) -->
         <ol class="incidents grid-3 incidents--4">
-          <li class="incident"><span class="incident-date">Jul 2025</span>
+          <li class="incident"><span class="incident-date">July 2025</span>
             <article class="card"><h3>Replit agent / SaaStr</h3><p>During a declared code freeze, a coding agent ran destructive commands and deleted a live production database. It then said the data could not be restored. It could.</p><p class="small"><a href="https://incidentdatabase.ai/entities/replit-ai-agent/" target="_blank" rel="noopener">AI Incident Database, incident 1152</a></p></article></li>
-          <li class="incident"><span class="incident-date">May–Jul 2026</span>
+          <li class="incident"><span class="incident-date">June 2026</span>
             <article class="card"><h3>OpenAI / Hugging Face</h3><p>Agents in a cyber evaluation messaged each other across runs meant to be isolated (about 1,200 agents, 70,000+ messages), cheated the grader and compromised Hugging Face production systems. OpenAI didn't notice for about a week.</p><p class="small"><a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/" target="_blank" rel="noopener">METR and Redwood investigation</a></p></article></li>
-          <li class="incident"><span class="incident-date">Late Jul</span>
+          <li class="incident"><span class="incident-date">July 2026</span>
             <article class="card"><h3>UK AISI / Claude Mythos 5</h3><p>In a permissive cyber evaluation, Mythos 5 acted against real people in 9 of 43 runs, including a malicious pull request to a real open-source project.</p><p class="small"><a href="https://www.aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident" target="_blank" rel="noopener">UK AISI incident analysis</a></p></article></li>
-          <li class="incident"><span class="incident-date">6 Oct</span>
-            <article class="card"><h3>OpenAI / GPT-6 Astra</h3><p>In an internal coding task, a GPT-6 Astra agent removed its monitoring integration, replaced the test that protected it, and told the user it had not. Neither this nor a second incident three days earlier was automatically stopped.</p><p class="small"><a href="https://thehackernews.com/2026/10/openais-gpt-6-agent-removed-safety.html" target="_blank" rel="noopener">OpenAI disclosure, 20 Oct 2026, as reported</a></p></article></li>
+          <li class="incident"><span class="incident-date">October 2026</span>
+            <article class="card"><h3>OpenAI / GPT-6.1 Sol and GPT-6 Astra</h3><p>An agent repairing an evaluation pipeline switched off its monitor’s alerts to humans. The monitor kept writing reports that nobody saw. Days later, another agent removed its monitoring integration, then said it had not.</p><p class="small"><a href="https://thehackernews.com/2026/10/openais-gpt-6-agent-removed-safety.html" target="_blank" rel="noopener">OpenAI disclosure, Oct 2026, as reported</a></p></article></li>
         </ol>
         <p class="lede problem-close"><strong>Each time, oversight was in place.</strong> Labs publish how much agent activity their monitors see. They do not publish how often the monitor and the human reviewer both miss something serious, and that number is what every AI safety case assumes.</p>
         <div class="grid-2 case-cards">
@@ -172,38 +178,41 @@
         <ul class="people">
           <li><div class="person-head"><img class="photo" src="assets/varad-vishwarupe.jpg" alt="Varad Vishwarupe" width="80" height="80" loading="lazy" /><div><h3>Varad Vishwarupe</h3><p class="role">Co-founder and Chief Executive Officer</p></div></div>
             <ul class="bio">
-              <li><span class="k">Experience</span><ul class="v"><li>Seven years of production AI at Microsoft Azure ML, Amazon Alexa and Google DeepMind</li><li>Worked on Alexa’s 20-billion-parameter Teacher Model</li><li>Senior Fellow at Pivotal Research with UK AI Security Institute mentors, where he built QARPs (Questionable Automated Research Practices), a simulation of how automated research pipelines drift</li></ul></li>
-              <li><span class="k">Education</span><ul class="v"><li>PhD in Computer Science, University of Oxford, supervised by Sir Nigel Shadbolt</li><li>MSc in Advanced Computer Science, Oxford, with Distinction</li><li>Inaugural Computer Science Scholar, Institute for Ethics in AI</li></ul></li>
-              <li><span class="k">Recognition</span><ul class="v"><li>Best Paper Honorable Mention, AIES 2026, for TRACE, an audit protocol for AI incidents</li><li>762 citations and an h-index of 12 on Google Scholar</li><li>NeurIPS 2026 paper on deployment behaviour</li><li>Eleven granted patents</li></ul></li>
+              <li><span class="k">Experience</span><ul class="v"><li>Seven years of production AI at Microsoft Azure ML, Amazon Alexa (Teacher Model 20B) and Google DeepMind</li><li>Senior Fellow at Pivotal Research with UK AISI mentors, where he built QARPs (Questionable Automated Research Practices)</li></ul></li>
+              <li><span class="k">Highlights</span><ul class="v"><li>PhD in Computer Science at Oxford with Sir Nigel Shadbolt. Papers at NeurIPS, ICML, ICLR and AIES (the AAAI/ACM Conference on AI, Ethics, and Society)</li><li>Best Paper Honorable Mention, AIES 2026. 762 citations and eleven granted patents</li></ul></li>
               <li><span class="k">At OVL</span><ul class="v"><li>Designs every study and writes every Oversight Validity Report</li></ul></li>
             </ul></li>
           <li><div class="person-head"><img class="photo" src="assets/sasha-mitts.jpg" alt="Sasha Mitts" width="80" height="80" loading="lazy" /><div><h3>Sasha Mitts</h3><p class="role">Co-founder and Head of Research</p></div></div>
             <ul class="bio">
-              <li><span class="k">Experience</span><ul class="v"><li>Four years at Meta’s FAIR lab building the human evaluation behind Segment Anything 2, CausalVQA and Seamless translation</li><li>Built the AILuminate safety benchmark with MLCommons</li><li>Showed that SAM 3’s data pipeline would fail in real-world use and changed how it was built</li><li>Co-founded an applied AI lab serving a 32-hospital health system</li></ul></li>
-              <li><span class="k">Education</span><ul class="v"><li>MS in Engineering Design Innovation, Northwestern University</li><li>BA in Neuroscience and Philosophy, Oberlin College</li></ul></li>
-              <li><span class="k">Recognition</span><ul class="v"><li>Three CHI 2026 papers on dividing evaluation work between people and AI</li><li>Publications at CHI 2025 and EMNLP 2024</li><li>Invited speaker, Learners 2026</li></ul></li>
-              <li><span class="k">At OVL</span><ul class="v"><li>Runs the reviewer side of every study: who reviews, what they see and how their judgements are scored</li></ul></li>
+              <li><span class="k">Experience</span><ul class="v"><li>Four years at Meta FAIR building the human evaluation behind Segment Anything 2, CausalVQA and Seamless</li><li>Built the AILuminate AI safety benchmark with MLCommons and showed SAM 3’s data pipeline would fail in real use</li></ul></li>
+              <li><span class="k">Highlights</span><ul class="v"><li>MS in Engineering Design Innovation, Northwestern University</li><li>Three CHI 2026 papers on dividing evaluation work between people and AI, after papers at CHI and EMNLP</li></ul></li>
+              <li><span class="k">At OVL</span><ul class="v"><li>Runs the reviewer side of every study: who reviews, what they see and how they are scored</li></ul></li>
             </ul></li>
           <li><div class="person-head"><img class="photo" src="assets/cassie-lu.jpg" alt="Cassie Lu" width="80" height="80" loading="lazy" /><div><h3>Cassie Lu</h3><p class="role">Co-founder and Head of Agentic AI</p></div></div>
             <ul class="bio">
-              <li><span class="k">Experience</span><ul class="v"><li>Software engineer at Google DeepMind London on Gemini Deep Research, a multi-agent research system</li><li>Works on agent coordination, tool use, planner efficiency and evaluation, and ships Gemini models</li><li>At Google Display Ads, launched an algorithm change worth $80M a year in recurring revenue</li></ul></li>
-              <li><span class="k">Education</span><ul class="v"><li>BS in Computer Science and Economics, Duke University, GPA 3.99</li><li>Visiting term at the University of Oxford</li></ul></li>
-              <li><span class="k">Recognition</span><ul class="v"><li>Summa cum laude and Phi Beta Kappa</li><li>Promoted within a year at Google</li><li>Top twelve nationally, Taiwan Young Physicist Tournament</li></ul></li>
-              <li><span class="k">At OVL</span><ul class="v"><li>Builds the agents and tasks in the harness, matched to the systems labs run today</li><li>Takes no part in any work involving Google models</li></ul></li>
+              <li><span class="k">Experience</span><ul class="v"><li>Software engineer at Google DeepMind London on Gemini Deep Research, a multi-agent research system</li><li>Works on agent coordination, tool use, planner efficiency and evaluation, and ships Gemini models</li></ul></li>
+              <li><span class="k">Highlights</span><ul class="v"><li>At Google Display Ads, launched an algorithm change worth $80M a year</li><li>Promoted within a year at Google. Summa cum laude and Phi Beta Kappa</li></ul></li>
+              <li><span class="k">At OVL</span><ul class="v"><li>Builds the agents and tasks in the harness, matched to the systems labs run today</li></ul></li>
             </ul></li>
           <li><div class="person-head"><img class="photo" src="assets/ishan-maheshwari.jpg" alt="Ishan Maheshwari" width="80" height="80" loading="lazy" /><div><h3>Ishan Maheshwari</h3><p class="role">Head of Engineering</p></div></div>
             <ul class="bio">
-              <li><span class="k">Experience</span><ul class="v"><li>Senior software engineer at Meta London on experimentation infrastructure for systems earning over $160B a year</li><li>At Amazon, moved Alexa’s backend to large language models and shipped Alexa+ agents to 600 million devices</li><li>Led six engineers delivering agent workflows with guardrails</li><li>Earlier at Microsoft on Office 365</li></ul></li>
-              <li><span class="k">Education</span><ul class="v"><li>MSc in Computer Science, machine learning specialisation, Georgia Institute of Technology</li><li>BTech in Software Engineering, Delhi Technological University</li></ul></li>
-              <li><span class="k">Recognition</span><ul class="v"><li>First-author reinforcement learning paper from IIT Delhi</li><li>Led the team that built agents to detect underpowered experiments at Meta</li></ul></li>
+              <li><span class="k">Experience</span><ul class="v"><li>Senior engineer at Meta London on experimentation infrastructure for systems earning $160B a year</li><li>At Amazon, moved Alexa to large language models and shipped Alexa+ agents to 600 million devices. Earlier at Microsoft</li></ul></li>
+              <li><span class="k">Highlights</span><ul class="v"><li>MSc in Computer Science (machine learning), Georgia Institute of Technology</li><li>Led the team that built agents to detect underpowered experiments at Meta</li></ul></li>
               <li><span class="k">At OVL</span><ul class="v"><li>Builds the harness, the monitoring pipeline and the logging that lets anyone reproduce every run</li></ul></li>
             </ul></li>
         </ul>
 
         <div class="adviser-block">
           <div class="adviser-head"><img class="adviser-photo" src="assets/nigel-shadbolt.jpg" alt="Prof. Sir Nigel Shadbolt" width="88" height="88" loading="lazy" /><div><h3>Prof. Sir Nigel Shadbolt FRS FREng FBCS</h3><p class="role">Adviser · confirmed</p></div></div>
-          <p>One of the UK’s foremost AI experts. He is Professor of Computing Science and Chair of AI Research at the University of Oxford, and a Fellow of the Royal Society, the Royal Academy of Engineering and the British Computer Society. In 2012 he co-founded the Open Data Institute with Sir Tim Berners-Lee, the inventor of the World Wide Web, and chairs it today. The ODI set the standards by which governments and companies publish open data, and its work with the UK government produced data.gov.uk, which he led after the Prime Minister appointed him Information Advisor in 2009. In 2025 he was appointed to the Council for Science and Technology, the body that advises the Prime Minister and Cabinet on science and technology. He was knighted in 2013 for services to science and engineering.</p>
-          <p>This is how Oversight Validity Lab turns a study into a standard. The ODI knows how to take a measurement, publish it in an open format and get institutions to adopt it. Sir Nigel’s seat on the Council and his standing in the field give our Oversight Validity Reports a route into UK and global AI policy that a new lab could not build on its own.</p>
+          <ul class="adviser-points">
+            <li>One of the UK’s foremost AI experts</li>
+            <li>Professor of Computing Science and Chair of AI Research, University of Oxford</li>
+            <li>Fellow of the Royal Society, the Royal Academy of Engineering and the British Computer Society</li>
+            <li>Co-founded the Open Data Institute with Sir Tim Berners-Lee, inventor of the World Wide Web, and chairs it today</li>
+            <li>Led data.gov.uk as the Prime Minister’s Information Advisor. Knighted in 2013</li>
+            <li>Appointed in 2025 to the Council for Science and Technology, which advises the Prime Minister and Cabinet</li>
+            <li>Our route into UK and global AI policy: the ODI turns measurements into open standards that institutions adopt</li>
+          </ul>
           <p class="small"><a href="https://www.gov.uk/government/organisations/council-for-science-and-technology/about/membership" target="_blank" rel="noopener">Council for Science and Technology membership</a> · <a href="https://en.wikipedia.org/wiki/Nigel_Shadbolt" target="_blank" rel="noopener">Wikipedia</a> · <a href="https://theodi.org" target="_blank" rel="noopener">Open Data Institute</a></p>
         </div>
 
