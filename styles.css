@@ -498,3 +498,13 @@ body.film-lock { overflow: hidden; }
 .adviser-initials { display: grid; place-items: center; width: 88px; height: 88px; border-radius: 50%; background: #1E3A60; border: 2px solid #3C5470; color: #8CC3E0; font: 700 1.75rem/1 var(--font-head); flex: none; }
 .advisers .adviser-points { grid-template-columns: 1fr; }
 .advisers .adviser-points li { text-align: left !important; }
+
+@media (max-width: 560px) {
+  .film-frame { aspect-ratio: auto; overflow: visible; border: 0; background: none; box-shadow: none; border-radius: 0; }
+  .film-frame video { height: auto; aspect-ratio: 16 / 9; border-radius: 12px; border: 1px solid #3C5470; }
+  .film-play { position: static; transform: none; display: flex; justify-content: center; width: 100%; max-width: none; margin: 14px 0 0; padding: 10px 16px; }
+  .film-play-text strong { display: block; font-size: 1rem; }
+  .film-play-text span { display: none; }
+  .film-enter { margin-top: 12px; }
+}
+.film-play:focus:not(:focus-visible) { outline: none; }

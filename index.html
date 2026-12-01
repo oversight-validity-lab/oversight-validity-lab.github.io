@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=IBM+Plex+Sans:wght@400;600&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=13" />
   <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('ovl-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t='dark'}d.setAttribute('data-theme',t);d.classList.add('js')})()</script>
 </head>
 <body>
@@ -35,8 +35,8 @@
           <button class="film-close" id="film-close" type="button" aria-label="Close the film and enter the site">&times;</button>
         </div>
         <div class="film-frame">
-          <video id="film-video" src="assets/ovl-film.mp4" poster="assets/ovl-film-poster.jpg" preload="metadata" playsinline controls></video>
-          <button class="film-play" id="film-play" type="button"><span class="film-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span><span class="film-play-text"><strong>Let us take you on our flight</strong><span>Play the film with sound</span></span></button>
+          <video id="film-video" src="assets/ovl-film.mp4?v=13" poster="assets/ovl-film-cover.jpg" preload="metadata" playsinline controls></video>
+          <button class="film-play" id="film-play" type="button"><span class="film-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span><span class="film-play-text"><strong>Let us take you on our flight</strong><span>Play the film</span></span></button>
         </div>
         <button class="film-enter" id="film-enter" type="button">Enter the site</button>
       </div>
@@ -303,6 +303,6 @@
   <footer class="site-footer">
     <div class="container"><svg viewBox="0 0 110 100" aria-hidden="true" class="mark" width="40" height="36"><ellipse cx="54" cy="46" rx="36" ry="32" fill="none" stroke="var(--fg)" stroke-width="11"/><path d="M30 72 L12 94" stroke="var(--fg)" stroke-width="12" stroke-linecap="round"/><g fill="var(--blue)"><rect x="38" y="30" width="14" height="14" rx="3.5"/><rect x="56" y="30" width="14" height="14" rx="3.5"/><rect x="38" y="48" width="14" height="14" rx="3.5"/></g><rect x="56" y="48" width="14" height="14" rx="3.5" fill="#D9541E"/></svg><span>Oversight Validity Lab · Proposed independent non-profit</span></div>
   </footer>
-  <script src="main.js" defer></script>
+  <script src="main.js?v=13" defer></script>
 </body>
 </html>
