@@ -349,7 +349,7 @@ h2 + .lede { margin-top: 20px; }
 .case-cards h3 { color: var(--fg); }
 
 /* ===== Justified body text ===== */
-p, .lede, li, td, .hero-meta, .problem-close, .stats li div { text-align: justify; text-align-last: left; hyphens: auto; -webkit-hyphens: auto; }
+p, .lede, li, td, .hero-meta, .problem-close, .stats li div { text-align: justify; text-align-last: left; hyphens: none; -webkit-hyphens: none; overflow-wrap: normal; text-wrap: pretty; }
 .nav a, .btn, .role, .status, .eyebrow, .incident-date, .small, th, h1, h2, h3, .proof, .chain-team li { text-align: left; hyphens: manual; }
 
 /* ===== Who covers each stage ===== */
@@ -425,3 +425,4 @@ p, .lede, li, td, .hero-meta, .problem-close, .stats li div { text-align: justif
 .why-what { margin: 24px 0 28px; }
 .why-what .card p + p { margin-top: 0; }
 .case-cards p, .why-what p { text-align: justify; }
+.research-table td, .table td { text-align: left; }

@@ -50,3 +50,22 @@
     io.observe(fig);
   });
 })();
+
+// Line breaks: never leave one word alone on a last line, never strand the first word of a
+// sentence at the end of a line, and keep a number with the word before it.
+(function () {
+  var NB = '\u00A0';
+  var sel = 'p, li, td, .lede, h1, h2, h3, .closing-line, .results-close';
+  document.querySelectorAll(sel).forEach(function (el) {
+    var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null);
+    var nodes = [], n;
+    while ((n = walker.nextNode())) nodes.push(n);
+    nodes.forEach(function (t, i) {
+      var v = t.nodeValue;
+      v = v.replace(/([.?!:]) (\S+) /g, '$1 $2' + NB);
+      v = v.replace(/(\S) (?=[\d$\u00A3+][\d.,%$\u00A3MBk]*[.,]?(\s|$))/g, '$1' + NB);
+      if (i === nodes.length - 1) v = v.replace(/ (\S+)\s*$/, NB + '$1');
+      t.nodeValue = v;
+    });
+  });
+})();
