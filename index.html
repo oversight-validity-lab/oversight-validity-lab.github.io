@@ -28,12 +28,19 @@
     </div>
   </header>
   <main id="main">
-    <section class="film" id="film" aria-label="Two-minute film">
-      <div class="film-frame">
-        <video id="film-video" src="assets/ovl-film.mp4" poster="assets/ovl-film-poster.jpg" autoplay muted playsinline preload="metadata" controls></video>
-        <button class="film-sound" id="film-sound" type="button">Turn sound on</button>
+    <div class="film-modal" id="film" role="dialog" aria-modal="true" aria-labelledby="film-title" hidden>
+      <div class="film-box">
+        <div class="film-top">
+          <p class="film-title" id="film-title">Oversight Validity Lab in two minutes</p>
+          <button class="film-close" id="film-close" type="button" aria-label="Close the film and enter the site">&times;</button>
+        </div>
+        <div class="film-frame">
+          <video id="film-video" src="assets/ovl-film.mp4" poster="assets/ovl-film-poster.jpg" preload="metadata" playsinline controls></video>
+          <button class="film-play" id="film-play" type="button"><span class="film-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span><span class="film-play-text"><strong>Let us take you on our flight</strong><span>Play the film with sound</span></span></button>
+        </div>
+        <button class="film-enter" id="film-enter" type="button">Enter the site</button>
       </div>
-    </section>
+    </div>
     <!-- 1 · Hero -->
     <section class="screen screen--full hero" id="top">
       <div class="container split">
@@ -44,9 +51,10 @@
           <p class="lede hero-sub">Labs publish how much agent activity their monitors see. We measure what the monitors and their human reviewers miss, starting with AI agents doing AI research.</p>
           <div class="btn-row">
             <a class="btn btn--primary" href="#study">See the first study</a>
+            <button class="btn btn--ghost film-open" type="button">Watch the film</button>
             <a class="btn btn--ghost" href="#contact">Talk to us</a>
           </div>
-          <p class="hero-meta">Partners: <b>the Open Data Institute</b> and <b>the Oxford Institute for Ethics in AI</b>. Adviser: <b>Prof. Sir Nigel Shadbolt</b>.</p>
+          <p class="hero-meta">Partners: <b>the Open Data Institute</b> and <b>the Oxford Institute for Ethics in AI</b>. Advisers: <b>Prof. Sir Nigel Shadbolt</b> (Oxford) and <b>Prof. Frank Stajano</b> (Cambridge).</p>
         </div>
         <figure class="pipeline pipeline--unknown">
 <svg class="fig-desktop pipeline-svg" viewBox="0 14 960 398" width="960" height="398" role="img" aria-labelledby="pl-title-hd pl-desc-hd" xmlns="http://www.w3.org/2000/svg">
@@ -202,18 +210,31 @@
             </ul></li>
         </ul>
 
+        <div class="advisers">
         <div class="adviser-block">
-          <div class="adviser-head"><img class="adviser-photo" src="assets/nigel-shadbolt.jpg" alt="Prof. Sir Nigel Shadbolt" width="88" height="88" loading="lazy" /><div><h3>Prof. Sir Nigel Shadbolt FRS FREng FBCS</h3><p class="role">Adviser · confirmed</p></div></div>
+          <div class="adviser-head"><img class="adviser-photo" src="assets/nigel-shadbolt.jpg" alt="Prof. Sir Nigel Shadbolt" width="88" height="88" loading="lazy" /><div><h3>Prof. Sir Nigel Shadbolt FRS FREng FBCS</h3><p class="role">Adviser, Oxford</p></div></div>
           <ul class="adviser-points">
             <li>One of the UK’s foremost AI experts</li>
             <li>Professor of Computing Science and Chair of AI Research, University of Oxford</li>
             <li>Fellow of the Royal Society, the Royal Academy of Engineering and the British Computer Society</li>
             <li>Co-founded the Open Data Institute with Sir Tim Berners-Lee, inventor of the World Wide Web, and chairs it today</li>
-            <li>Led data.gov.uk as the Prime Minister’s Information Advisor. Knighted in 2013</li>
             <li>Appointed in 2025 to the Council for Science and Technology, which advises the Prime Minister and Cabinet</li>
             <li>Our route into UK and global AI policy: the ODI turns measurements into open standards that institutions adopt</li>
           </ul>
           <p class="small"><a href="https://www.gov.uk/government/organisations/council-for-science-and-technology/about/membership" target="_blank" rel="noopener">Council for Science and Technology membership</a> · <a href="https://en.wikipedia.org/wiki/Nigel_Shadbolt" target="_blank" rel="noopener">Wikipedia</a> · <a href="https://theodi.org" target="_blank" rel="noopener">Open Data Institute</a></p>
+        </div>
+        <div class="adviser-block">
+          <div class="adviser-head"><span class="adviser-initials" aria-hidden="true">FS</span><div><h3>Prof. Frank Stajano</h3><p class="role">Adviser, Cambridge</p></div></div>
+          <ul class="adviser-points">
+            <li>Professor of Security and Privacy, University of Cambridge, and a Fellow of Trinity College</li>
+            <li>Head of Cambridge’s GCHQ-endorsed Academic Centre of Excellence in Cyber Security Research</li>
+            <li>CEO and co-founder of Cambridge Cyber, a consultancy for penetration testing, security advice and training</li>
+            <li>Founded the C2C capture-the-flag competition with MIT in 2015 to train new cyber defenders</li>
+            <li>Industry experience at Google, Toshiba, AT&amp;T, Oracle and Olivetti</li>
+            <li>Researches security, privacy and usability, including the human side of attacks and fraud</li>
+          </ul>
+          <p class="small"><a href="https://www.cst.cam.ac.uk/node/17422" target="_blank" rel="noopener">Cambridge profile</a></p>
+        </div>
         </div>
 
         <div class="partners">
