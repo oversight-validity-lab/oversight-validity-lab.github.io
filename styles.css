@@ -426,3 +426,18 @@ p, .lede, li, td, .hero-meta, .problem-close, .stats li div { text-align: justif
 .why-what .card p + p { margin-top: 0; }
 .case-cards p, .why-what p { text-align: justify; }
 .research-table td, .table td { text-align: left; }
+
+/* Closing flight: an OVL A380 climbs from Project Tailwind to its destination */
+.flight { margin: 36px 0 8px; }
+.flight svg { display: block; width: 100%; height: auto; overflow: visible; }
+.fl-trail { fill: none; stroke: var(--accent); stroke-width: 4; stroke-dasharray: 14 12; stroke-linecap: round; }
+.fl-runway { fill: var(--line-strong); } .fl-runway-marks rect { fill: var(--blue); opacity: .7; }
+.fl-wind line { stroke: var(--blue); stroke-width: 2.5; stroke-linecap: round; opacity: .25; }
+.fl-label { font: 700 24px var(--font-head); fill: var(--ink); }
+.fl-sub { font: 500 18px var(--font-body); fill: var(--blue-text); }
+.fl-dest-k { font: 700 16px var(--font-head); letter-spacing: .14em; fill: var(--blue-text); }
+.fl-pin { fill: var(--blue); stroke: var(--blue-text); stroke-width: 1.2; } .fl-pin-dot { fill: #F4F7FA; }
+.fl-wing { fill: #CFE3F1; stroke: #8FA8BD; stroke-width: 1.5; } .fl-engine { fill: #AFC3D6; }
+.fl-body { fill: #F7FAFC; stroke: #8FA8BD; stroke-width: 1.5; }
+.fl-livery { font: 900 27px var(--font-head); letter-spacing: 3px; fill: #0B1A33; stroke: #0B1A33; stroke-width: .9px; text-anchor: middle; }
+@media (max-width: 640px) { .fl-label { font-size: 34px; } .fl-sub { font-size: 26px; } .fl-dest-k { font-size: 22px; } }

@@ -69,3 +69,33 @@
     });
   });
 })();
+
+// Closing flight: the A380 takes off from Project Tailwind and climbs to the pin, once, when it scrolls into view.
+(function () {
+  var path = document.getElementById('fl-path'), plane = document.getElementById('fl-plane'), clip = document.getElementById('fl-cliprect');
+  if (!path || !plane || !clip || !path.getTotalLength) return;
+  var L = path.getTotalLength();
+  function place(f) {
+    var p = path.getPointAtLength(L * f), q = path.getPointAtLength(Math.min(L, L * f + 1)), r = path.getPointAtLength(Math.max(0, L * f - 1));
+    var a = Math.atan2(q.y - r.y, q.x - r.x) * 180 / Math.PI;
+    plane.setAttribute('transform', 'translate(' + p.x.toFixed(1) + ' ' + p.y.toFixed(1) + ') rotate(' + a.toFixed(1) + ') scale(0.6)');
+    clip.setAttribute('width', (p.x + 4).toFixed(1));
+  }
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) { place(1); return; }
+  place(0);
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      io.disconnect();
+      var t0 = null, D = 3200;
+      function step(ts) {
+        if (t0 === null) t0 = ts;
+        var x = Math.min(1, (ts - t0) / D), f = x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2;
+        place(f); if (x < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }, { threshold: 0.4 });
+  io.observe(path.closest('figure'));
+})();
