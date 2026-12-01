@@ -100,7 +100,7 @@
   io.observe(path.closest('figure'));
 })();
 
-// Opening film: opens once per visit as a window over the site. One click plays it with sound.
+// Opening video: opens once per visit as a window over the site. One click plays it with sound.
 (function () {
   var modal = document.getElementById('film'), v = document.getElementById('film-video'), play = document.getElementById('film-play');
   if (!modal || !v || !play) return;
@@ -108,13 +108,14 @@
   function open() { last = document.activeElement; modal.hidden = false; document.body.classList.add('film-lock'); play.hidden = false; play.focus(); }
   function close() { v.pause(); modal.hidden = true; document.body.classList.remove('film-lock'); try { sessionStorage.setItem('ovl-film-seen', '1'); } catch (e) {} if (location.hash === '#film') history.replaceState(null, '', location.pathname); if (last && last.focus) last.focus(); }
   v.controls = false;
-  play.addEventListener('click', function () { v.muted = false; v.currentTime = 0; v.controls = true; v.play(); play.hidden = true; });
+  play.addEventListener('click', function () { v.muted = false; v.volume = 0.6; v.currentTime = 0; v.controls = true; v.play(); play.hidden = true; });
   v.addEventListener('play', function () { play.hidden = true; v.controls = true; });
   document.getElementById('film-close').addEventListener('click', close);
   document.getElementById('film-enter').addEventListener('click', close);
   modal.addEventListener('click', function (e) { if (e.target === modal) close(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !modal.hidden) close(); });
   document.querySelectorAll('.film-open').forEach(function (b) { b.addEventListener('click', open); });
+  v.volume = 0.6;
   var seen = false; try { seen = sessionStorage.getItem('ovl-film-seen') === '1'; } catch (e) {}
   if (location.hash === '#film' || !seen) open();
 })();
