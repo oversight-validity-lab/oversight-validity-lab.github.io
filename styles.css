@@ -441,3 +441,21 @@ p, .lede, li, td, .hero-meta, .problem-close, .stats li div { text-align: justif
 .fl-body { fill: #F7FAFC; stroke: #8FA8BD; stroke-width: 1.5; }
 .fl-livery { font: 900 27px var(--font-head); letter-spacing: 3px; fill: #0B1A33; stroke: #0B1A33; stroke-width: .9px; text-anchor: middle; }
 @media (max-width: 640px) { .fl-label { font-size: 34px; } .fl-sub { font-size: 26px; } .fl-dest-k { font-size: 22px; } }
+
+/* Bios as bullet points */
+.bio ul.v { margin: 0; padding-left: 18px; list-style: disc; }
+.bio ul.v li { display: list-item; padding: 0 0 4px; border: 0; margin: 0; font-size: 0.9375rem; line-height: 1.5; color: var(--text); text-align: left; }
+.bio ul.v li::marker { color: var(--blue); }
+.bio > li:last-child ul.v li { color: var(--fg); font-weight: 600; }
+/* Four incidents */
+@media (min-width: 960px) { .incidents--4 { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 720px) and (max-width: 959px) { .incidents--4 { grid-template-columns: repeat(2, 1fr); } }
+/* Tailwind fit */
+.tailwind-fit { margin-top: 40px; padding: 24px 28px; border: 1px solid var(--line-strong); border-radius: 14px; background: var(--surface); }
+.tailwind-fit h3 { margin: 0 0 14px; }
+.tailwind-fit ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+@media (min-width: 720px) { .tailwind-fit ul { grid-template-columns: 1fr 1fr; } }
+.tailwind-fit li { display: flex; flex-direction: column; gap: 4px; text-align: left; }
+.tf-cat { font: 700 0.75rem/1.4 var(--font-head); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-text); }
+.tailwind-fit strong { font: 700 1.125rem/1.3 var(--font-head); color: var(--fg); }
+.incidents--4 .card p { text-align: left; }
