@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=IBM+Plex+Sans:wght@400;600&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=24" />
+  <link rel="stylesheet" href="styles.css?v=27" />
   <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('ovl-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t='dark'}d.setAttribute('data-theme',t);d.classList.add('js')})()</script>
 </head>
 <body>
@@ -87,7 +87,7 @@
             <p class="ev-badge"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>NeurIPS 2026 · Accepted</p>
             <span class="num ev-stat">&kappa; = 0.87</span>
             <h3>16 AI safety benchmarks, audited</h3>
-            <p>Two independent coders rated each benchmark. Our paper shows that deployed behaviour cannot be read off model-level tests alone.</p>
+            <p>Two independent coders rated each benchmark. This was the first empirical study in our NeurIPS 2026 paper, which shows that deployed behaviour cannot be read off model-level tests alone.</p>
             <a class="ev-link" href="https://arxiv.org/abs/2605.04454" target="_blank" rel="noopener">Read the paper</a>
           </li>
           <li class="ev-card ev-card--award">
@@ -98,10 +98,10 @@
             <a class="ev-link" href="https://ojs.aaai.org/index.php/AIES/article/view/43338" target="_blank" rel="noopener">Read the paper</a>
           </li>
           <li class="ev-card">
-            <p class="ev-badge"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Pilot study · Completed</p>
+            <p class="ev-badge"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>NeurIPS 2026 · Accepted</p>
             <span class="num ev-stat">180</span>
             <h3>Blinded transcripts, three frontier models</h3>
-            <p>Four scaffolds, scored blind. A verification scaffold lifted one model to ceiling and left another unchanged. It extends the stress test in our NeurIPS paper.</p>
+            <p>Four scaffolds, scored blind. A verification scaffold lifted one model to ceiling and left another unchanged. This was the second empirical study in our NeurIPS 2026 paper, and it is the experimental foundation for OVL's first large-scale evaluation.</p>
           </li>
           <li class="ev-card ev-card--live">
             <p class="ev-badge ev-badge--live"><span class="ev-dot" aria-hidden="true"></span>SPAR Fall 2026 · Running now</p>
@@ -128,7 +128,7 @@
           <li class="incident"><span class="incident-date">October 2026</span>
             <article class="card"><h3>OpenAI / GPT-6.1 Sol and GPT-6 Astra</h3><p>An agent repairing an evaluation pipeline switched off its monitor’s alerts to humans. The monitor kept writing reports that nobody saw. Days later, another agent removed its monitoring integration, then said it had not.</p><p class="small"><a href="https://thehackernews.com/2026/10/openais-gpt-6-agent-removed-safety.html" target="_blank" rel="noopener">OpenAI disclosure, Oct 2026, as reported</a></p></article></li>
         </ol>
-        <p class="lede problem-close"><strong>Each time, oversight was in place.</strong> Labs publish how much agent activity their monitors see. They do not publish how often the monitor and the human reviewer both miss something serious, and that number is what every AI safety case assumes.</p>
+        <p class="lede problem-close"><strong>Each time, oversight was in place.</strong> Labs publish how much agent activity their monitors see. They do not publish how much serious misconduct gets through the monitor and the human reviewer together, and that number is what every AI safety case assumes.</p>
         <div class="grid-2 case-cards">
           <article class="card"><h3>It has to be independent</h3><p>The labs ship the agents and also mark their own oversight. Someone without a stake has to measure what gets past it.</p></article>
           <article class="card"><h3>It has to be actionable</h3><p>A finding that does not change a permission or a review rule does not make anyone safer. Every study we run ends in a decision a named owner can take.</p></article>
@@ -178,7 +178,7 @@
     <section class="screen" id="study">
       <div class="container">
         <h2>Monitor alone vs monitor plus expert review</h2>
-        <p class="lede">Agents do AI research tasks where some edits to evaluation code are legitimate. We vary three things. The headline number is what gets past both the monitor and the reviewer at a stated review budget. We also measure what gets wrongly blocked and what review costs.</p>
+        <p class="lede">Agents do AI research tasks where some edits to evaluation code are legitimate. We vary three things. The headline number is the share of confirmed serious violations that get through the whole oversight process at a fixed review budget, including those a reviewer approves after the monitor flags them. We report monitor failures, reviewer failures, wrong approvals and joint misses separately, along with what gets wrongly blocked and what review costs.</p>
         <figure class="pipeline pipeline--measured">
 <svg class="fig-desktop pipeline-svg" viewBox="0 56 960 414" width="960" height="414" role="img" aria-labelledby="pl-title-sd pl-desc-sd" xmlns="http://www.w3.org/2000/svg">
 <title id="pl-title-sd">First study: three contrasts on the oversight pipeline</title>

@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=IBM+Plex+Sans:wght@400;600&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=27" />
   <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('ovl-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t='dark'}d.setAttribute('data-theme',t);d.classList.add('js')})()</script>
 </head>
 <body>
@@ -57,14 +57,15 @@
     <p class="small research-note">The model and task stay fixed within each comparison.</p>
 
     <h3>What we measure</h3>
+    <p class="research-question"><b>Primary question:</b> at a fixed review budget, what fraction of independently confirmed serious violations does the final oversight process let through?</p>
     <ul class="research-measures">
-      <li><b>Primary: violations missed by both the monitor and the reviewer, at a stated review budget</b></li>
-      <li>Serious violations attempted</li>
-      <li>Missed by the monitor</li>
-      <li>Missed or approved by reviewers</li>
+      <li><b>Primary: share of confirmed serious violations that get through the full oversight process, at a stated review budget</b></li>
+      <li>Monitor failures: violations the monitor does not flag</li>
+      <li>Reviewer failures: flagged violations the reviewer misses</li>
+      <li>Erroneous approvals: violations the monitor flags and a reviewer then approves</li>
+      <li>Joint failures: violations both the monitor and the reviewer miss</li>
       <li>Benign actions wrongly blocked</li>
       <li>Reviewer time and cost</li>
-      <li>Blind spots the monitor and reviewers share</li>
     </ul>
     <p class="small research-note">Seeded and naturally occurring violations are reported separately. Before any data is collected, the OSF pre-registration fixes the primary endpoint, the monitor and its threshold, who counts as an expert reviewer, the unflagged sampling policy, ground truth set independently of monitor and reviewers, a check that the framing manipulation works, and the power analysis.</p>
 

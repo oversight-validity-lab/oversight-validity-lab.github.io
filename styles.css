@@ -530,3 +530,6 @@ body.film-lock { overflow: hidden; }
 .ev-card h3 { margin: 0; font-size: 1.0625rem; line-height: 1.3; text-align: left; }
 .ev-card p:not(.ev-badge) { margin: 0; font-size: 0.9375rem; line-height: 1.55; color: var(--muted); }
 .ev-link { margin-top: auto; padding-top: 6px; font-size: 0.875rem; font-weight: 600; color: var(--fg); text-decoration: underline; text-underline-offset: 3px; }
+.research-question { max-width: var(--measure); margin: 0 0 18px; padding: 14px 18px; border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.research-measures li { text-align: left; }
+.research-measures li:first-child { grid-column: 1 / -1; }
