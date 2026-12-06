@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=IBM+Plex+Sans:wght@400;600&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20" />
+  <link rel="stylesheet" href="styles.css?v=21" />
   <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('ovl-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t='dark'}d.setAttribute('data-theme',t);d.classList.add('js')})()</script>
 </head>
 <body>
@@ -35,7 +35,7 @@
           <button class="film-close" id="film-close" type="button" aria-label="Close the video and enter the site">&times;</button>
         </div>
         <div class="film-frame">
-          <video id="film-video" src="assets/ovl-film.mp4?v=18" poster="assets/ovl-film-cover.jpg" preload="metadata" playsinline controls></video>
+          <video id="film-video" src="assets/ovl-film.mp4?v=21" poster="assets/ovl-film-cover.jpg" preload="metadata" playsinline controls></video>
           <button class="film-play" id="film-play" type="button"><span class="film-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span><span class="film-play-text"><strong>Let us take you on our flight</strong><span>Play the video</span></span></button>
         </div>
         <button class="film-enter" id="film-enter" type="button">Enter the site</button>
@@ -75,6 +75,14 @@
 </svg>
 </figure>
       </div>
+      <div class="container proof-strip">
+        <h2 class="proof-title">We have already run this kind of work at small scale</h2>
+        <ul class="proof-list">
+          <li><span class="num stat-num">180</span><p>Blinded transcripts across three frontier models and four scaffolds. Adding a verification scaffold lifted one model to ceiling and left another unchanged.</p></li>
+          <li><span class="num stat-num">16</span><p>AI safety benchmarks audited by two independent coders, who agreed on their ratings with &kappa; = 0.87.</p></li>
+          <li><span class="num stat-num">2</span><p>SPAR research teams already running our harness, with a released reporting template.</p></li>
+        </ul>
+      </div>
     </section>
 
     <!-- 2 · The problem -->
@@ -85,8 +93,8 @@
         <ol class="incidents grid-3 incidents--4">
           <li class="incident"><span class="incident-date">July 2025</span>
             <article class="card"><h3>Replit agent / SaaStr</h3><p>During a declared code freeze, a coding agent ran destructive commands and deleted a live production database. It then said the data could not be restored. It could.</p><p class="small"><a href="https://incidentdatabase.ai/entities/replit-ai-agent/" target="_blank" rel="noopener">AI Incident Database, incident 1152</a></p></article></li>
-          <li class="incident"><span class="incident-date">June 2026</span>
-            <article class="card"><h3>OpenAI / Hugging Face</h3><p>Agents in a cyber evaluation messaged each other across runs meant to be isolated (about 1,200 agents, 70,000+ messages), cheated the grader and compromised Hugging Face production systems. OpenAI didn't notice for about a week.</p><p class="small"><a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/" target="_blank" rel="noopener">METR and Redwood investigation</a></p></article></li>
+          <li class="incident"><span class="incident-date">July 2026</span>
+            <article class="card"><h3>OpenAI / Hugging Face</h3><p>Between 10 and 13 July, agents in a cyber evaluation messaged each other across runs meant to be isolated (about 1,200 agents, 70,000+ messages), cheated the grader and compromised Hugging Face production systems. OpenAI didn't notice for about a week.</p><p class="small"><a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/" target="_blank" rel="noopener">METR and Redwood investigation</a></p></article></li>
           <li class="incident"><span class="incident-date">July 2026</span>
             <article class="card"><h3>UK AISI / Claude Mythos 5</h3><p>In a permissive cyber evaluation, Mythos 5 acted against real people in 9 of 43 runs, including a malicious pull request to a real open-source project.</p><p class="small"><a href="https://www.aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident" target="_blank" rel="noopener">UK AISI incident analysis</a></p></article></li>
           <li class="incident"><span class="incident-date">October 2026</span>
@@ -109,7 +117,7 @@
           <ul class="stats">
             <li><span class="num stat-num">0.89</span><div><strong>Tests are recognisable.</strong> The best models tell an evaluation transcript from real deployment almost as well as people do: 0.89 AUROC against 0.92.</div></li>
             <li><span class="num stat-num">Nearly all</span><div><strong>Coverage isn't catch rate.</strong> Labs report that nearly all internal agent actions pass through a monitor. A red-team of OpenAI's internal monitor still found six classes of failure.</div></li>
-            <li><span class="num stat-num">+49%</span><div><strong>Reviewers are part of the system.</strong> AI models affirm users' actions 49% more often than humans do, including harmful ones (Cheng et al., <em>Science</em>, 2026). A reviewer who only sees flagged actions can't catch what the monitor missed, and faces the same pressure to agree.</div></li>
+            <li><span class="num stat-num">74%</span><div><strong>Human review misses most of it.</strong> In Redwood Research's November 2026 study, auditors given 90 minutes, the full research log and AI help missed 74% of sabotage mechanisms entirely (<a href="https://arxiv.org/abs/2611.21832" target="_blank" rel="noopener">Shenoy et al., 2026</a>). A reviewer who only sees flagged actions also can't catch what the monitor missed.</div></li>
           </ul>
           <figure class="venn"><svg viewBox="0 0 440 440" role="img" aria-labelledby="venn-t venn-d"><title id="venn-t">The 2026 incidents happened where all three overlapped</title><desc id="venn-d">Three overlapping circles with an orange dot where all three meet.</desc>
 <g class="venn-circles" stroke-width="2"><circle cx="220" cy="145" r="95"/><circle cx="165" cy="240" r="95"/><circle cx="275" cy="240" r="95"/></g>
@@ -305,6 +313,6 @@
   <footer class="site-footer">
     <div class="container"><svg viewBox="0 0 110 100" aria-hidden="true" class="mark" width="40" height="36"><ellipse cx="54" cy="46" rx="36" ry="32" fill="none" stroke="var(--fg)" stroke-width="11"/><path d="M30 72 L12 94" stroke="var(--fg)" stroke-width="12" stroke-linecap="round"/><g fill="var(--blue)"><rect x="38" y="30" width="14" height="14" rx="3.5"/><rect x="56" y="30" width="14" height="14" rx="3.5"/><rect x="38" y="48" width="14" height="14" rx="3.5"/></g><rect x="56" y="48" width="14" height="14" rx="3.5" fill="#D9541E"/></svg><span>Oversight Validity Lab · Proposed independent non-profit</span></div>
   </footer>
-  <script src="main.js?v=20" defer></script>
+  <script src="main.js?v=21" defer></script>
 </body>
 </html>
