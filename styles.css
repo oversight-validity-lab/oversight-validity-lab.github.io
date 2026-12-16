@@ -548,3 +548,4 @@ body.film-lock { overflow: hidden; }
 .crescendo .crescendo-b { color: var(--blue-text); }
 .crescendo + .closing { margin-top: 28px; }
 @media (max-width: 560px) { .closing-line { text-align: left !important; } }
+#contact .container > .closing-line:first-child { margin-top: 0; }
