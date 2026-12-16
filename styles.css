@@ -543,3 +543,8 @@ body.film-lock { overflow: hidden; }
 .ev-links { margin: auto 0 0 !important; padding-top: 6px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .ev-links .ev-link { margin: 0; padding: 0; }
 .contact-for { margin: 26px auto 0; text-align: center !important; text-align-last: center !important; color: var(--muted); font-size: 1.0625rem; max-width: none; }
+.crescendo { margin: 30px 0 0; font: 700 clamp(2rem, 3.6vw, 3rem)/1.12 var(--font-head); letter-spacing: -0.02em; color: var(--fg); text-align: left !important; text-align-last: left; }
+.crescendo span { display: block; }
+.crescendo .crescendo-b { color: var(--blue-text); }
+.crescendo + .closing { margin-top: 28px; }
+@media (max-width: 560px) { .closing-line { text-align: left !important; } }
