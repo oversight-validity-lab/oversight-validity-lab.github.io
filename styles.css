@@ -549,3 +549,5 @@ body.film-lock { overflow: hidden; }
 .crescendo + .closing { margin-top: 28px; }
 @media (max-width: 560px) { .closing-line { text-align: left !important; } }
 #contact .container > .closing-line:first-child { margin-top: 0; }
+.landscape-lede { max-width: 72ch; margin: 0 0 16px; }
+.landscape-lede + .grid-2 { margin-top: 28px; }
